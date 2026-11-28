@@ -15,7 +15,7 @@ created: 2026-11-13
 updated: 2026-11-25
 source_project: "BioConomy"
 anabranch_group: "12. Growth curves and limits"
-anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7"]
+anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "silent"
 anabranch_t1_says: "Does not take up whether consciousness exists beyond the body."
 anabranch_t1_cite: "Technological Revolutions and Financial Capital (2002), whole work; section not checked"
@@ -51,13 +51,23 @@ anabranch_t7_says: "Describes each technological revolution's half-century life 
 anabranch_t7_cite: "Technological Revolutions and Financial Capital (2002), ch. 3 'The Social Shaping of Technological Revolutions' (from p. 22), p. 29, and Figure 3.1 'The life cycle of a technological revolution', p. 30"
 anabranch_t7_grade: "[IC]"
 anabranch_t7_basis: "text"
+anabranch_t8: "qualifies"
+anabranch_t8_says: "(a) Each surge's financial frenzy ends in a crash and a turning point, followed by deployment and later maturity; silent on (b)."
+anabranch_t8_cite: "Technological Revolutions and Financial Capital (2002), the installation, turning point and deployment model"
+anabranch_t8_grade: "[IC]"
+anabranch_t8_basis: "review"
+anabranch_t9: "silent"
+anabranch_t9_says: "Models surges of technology and finance through installation, turning point and deployment; does not take up place-held and shared knowledge working together."
+anabranch_t9_cite: "Technological Revolutions and Financial Capital (2002), whole work"
+anabranch_t9_grade: "[IC]"
+anabranch_t9_basis: "review"
 ---
 
 Perez, C. (2002). *Technological Revolutions and Financial Capital: The Dynamics of Bubbles and Golden Ages*. Cheltenham: Edward Elgar.
 
 Perez reads economic history since the 1770s as five great surges, each set off by a technological revolution and lasting about half a century. In the installation period financial capital funds the new infrastructure, and the boom ends in a frenzy and a crash. At the turning point that follows, institutions are rebuilt; in the deployment period production capital leads and the technology spreads, sometimes into a golden age. The wiki takes from the book its vocabulary for what a crash leaves behind and who decides its use. The [[research/dark-ai-and-the-place-based-inheritance|Dark AI brief]] tests one reading of it, finding that the postwar golden age ran largely through national institutions.
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7; it qualifies T8; it is silent on T9.
 
 ## Cited by
 
@@ -70,6 +80,8 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t5-everyone-takes-part|T5. Everyone takes part]]
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
+- [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
+- [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
 
 <script type="application/ld+json">
 {

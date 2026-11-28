@@ -46,34 +46,34 @@ anabranch_t5_cite: "Peer to Peer (2019), whole work; section not checked"
 anabranch_t5_grade: "[TBV]"
 anabranch_t5_basis: "summary"
 anabranch_t6: "silent"
-anabranch_t6_says: "Does not take up whether the universe has a direction towards wholeness."
-anabranch_t6_cite: "Peer to Peer (2019), whole work; section not checked"
+anabranch_t6_says: "Describes a possible direction in human history only, towards associationism, held as a regulative idea; claims no direction for the universe."
+anabranch_t6_cite: "Peer to Peer: The Commons Manifesto (2019), section 4.1, p. 49"
 anabranch_t6_grade: "[TBV]"
-anabranch_t6_basis: "summary"
-anabranch_t7: "silent"
-anabranch_t7_says: "Does not take up a turn from place-based towards abstract thinking, or place-based thinking carrying on beside it."
-anabranch_t7_cite: "Peer to Peer (2019), whole work; section not checked"
+anabranch_t6_basis: "text"
+anabranch_t7: "qualifies"
+anabranch_t7_says: "(b, exchange) Reads history as shifts in the dominant mode of exchange from sedentarisation on; reciprocity carries on, subordinated; no turn in thought claimed."
+anabranch_t7_cite: "Peer to Peer: The Commons Manifesto (2019), ch. 4, sections 4.1 and 4.2, pp. 47 to 53"
 anabranch_t7_grade: "[TBV]"
-anabranch_t7_basis: "summary"
-anabranch_t8: "silent"
-anabranch_t8_says: "Does not take up growth meeting its limits, or drawing on the wisdom of the universe as the curve levels off."
-anabranch_t8_cite: "Peer to Peer (2019), whole work; section not checked"
+anabranch_t7_basis: "text"
+anabranch_t8: "qualifies"
+anabranch_t8_says: "(a) Capitalism's growth fixation cannot last in a finite environment and cannot solve the ecological crisis it creates; silent on (b)."
+anabranch_t8_cite: "Peer to Peer: The Commons Manifesto (2019), section 5.7, pp. 68 to 69; section 3.3, p. 40"
 anabranch_t8_grade: "[TBV]"
-anabranch_t8_basis: "summary"
-anabranch_t9: "silent"
-anabranch_t9_says: "The passage read treats the commons as a society-wide attractor; it does not take up place-based and global knowledge working together."
-anabranch_t9_cite: "Peer to Peer: The Commons Manifesto (2019), passage read only; chapter not confirmed"
-anabranch_t9_grade: "[TBV]"
-anabranch_t9_basis: "summary"
+anabranch_t8_basis: "text"
+anabranch_t9: "qualifies"
+anabranch_t9_says: "(a, c) Joins global commons of knowledge and design with local manufacturing, naming it cosmolocalism; (b) finds thin evidence and open limits in its cases."
+anabranch_t9_cite: "Peer to Peer: The Commons Manifesto (2019), section 3.3, pp. 39 to 41; section 2.5, pp. 27 to 28; section 5.5, pp. 65 to 67"
+anabranch_t9_grade: "[IC]"
+anabranch_t9_basis: "text"
 ---
 
 Bauwens, M., Kostakis, V. and Pazaitis, A. (2019). *Peer to Peer: The Commons Manifesto*. University of Westminster Press, London. ISBN 978-1-911534-77-8. DOI: [10.16997/book33](https://doi.org/10.16997/book33). [Open access on OAPEN](https://library.oapen.org/bitstream/id/2e3f561d-b1f5-4e7c-8da3-ccab0f00501d/UWP-033-REVISED.pdf).
 
 The book sets out commons-based peer production as a mode of production beyond state and market [TBV]. It describes a cycle in which open contribution, participatory governance and shared outputs build up commons, and it proposes a transition in which the commons comes to lead [TBV].
 
-Michel Bauwens, a co-author, is close to the BioConomy network. Run 5 read the book through Liodaki et al. (2025), and run 6a read one passage; neither found it taking up place-based and globally shared knowledge working together [TBV].
+Michel Bauwens, a co-author, is close to the BioConomy network. Run 5 read the book through Liodaki et al. (2025), and run 6a read one passage; neither found it taking up place-based and globally shared knowledge working together. Anabranch run 10 and a reading of the full text on 25 November 2026 place the book's joining in section 3.3 (pp. 39 to 41). It combines global digital commons of knowledge, software and design with local manufacturing, which the authors call cosmolocalism: what is light becomes global and what is heavy remains local [IC]. The authors hold that local initiatives need global complements to be effective, and they report thin empirical foundations and unresolved limits in their own cases (pp. 27 to 28 and 41) [IC].
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it is silent on T7; it is silent on T8; it is silent on T9.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7; it qualifies T8; it qualifies T9.
 
 ## Cited by
 

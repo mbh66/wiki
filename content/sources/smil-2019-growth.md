@@ -14,10 +14,10 @@ standing: "Widely reviewed, in the Guardian, New Scientist and Physics World amo
 on_seed_list: "no"
 grade: "[IC]"
 created: 2026-11-20
-updated: 2026-11-25
+updated: 2026-11-26
 source_project: "BioConomy"
 anabranch_group: "12. Growth curves and limits"
-anabranch_steps: ["T1", "T2", "T3", "T5", "T6", "T7", "T8", "T9"]
+anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "silent"
 anabranch_t1_says: "Does not take up whether consciousness exists beyond the body."
 anabranch_t1_cite: "Growth (2019), whole work; section not checked"
@@ -33,6 +33,11 @@ anabranch_t3_says: "Does not take up whether the brain filters consciousness or 
 anabranch_t3_cite: "Growth (2019), whole work; section not checked"
 anabranch_t3_grade: "[TBV]"
 anabranch_t3_basis: "summary"
+anabranch_t4: "qualifies"
+anabranch_t4_says: "Documents growth from microorganisms to empires as mostly S-shaped and bounded by physical limits, claiming no drive behind it."
+anabranch_t4_cite: "Growth (2019), ch. 1 'Trajectories: or common patterns of growth'; page not checked"
+anabranch_t4_grade: "[IC]"
+anabranch_t4_basis: "review"
 anabranch_t5: "silent"
 anabranch_t5_says: "Does not take up whether every individual takes part in a cosmic process."
 anabranch_t5_cite: "Growth (2019), whole work; section not checked"
@@ -68,13 +73,14 @@ Reviewers draw out his caution about models. Physics World reports his example o
 
 The wiki takes from it a careful user of logistic curves who doubts that a fit can show where a system now stands [TBV].
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T5; it is silent on T6; it qualifies T7; it qualifies T8; it is silent on T9.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it qualifies T4; it is silent on T5; it is silent on T6; it qualifies T7; it qualifies T8; it is silent on T9.
 
 ## Cited by
 
 - [[research/evolution-of-consciousness/anabranch/t1-consciousness-exists-beyond-the-body|T1. Consciousness exists beyond the body]]
 - [[research/evolution-of-consciousness/anabranch/t2-information-arrives|T2. Information arrives that Material Consciousness has not explained]]
 - [[research/evolution-of-consciousness/anabranch/t3-the-brain-filters-consciousness|T3. The brain filters consciousness]]
+- [[research/evolution-of-consciousness/anabranch/t4-the-universe-strives|T4. The universe strives towards higher expressions]]
 - [[research/evolution-of-consciousness/anabranch/t5-everyone-takes-part|T5. Everyone takes part]]
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]

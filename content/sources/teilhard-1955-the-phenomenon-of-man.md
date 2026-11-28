@@ -24,7 +24,7 @@ standing: "Medawar (Mind 1961) rejected it as science [IC]"
 on_seed_list: "yes"
 grade: "[IC]"
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-11-26
 source_project: "BioConomy"
 grid_group: "5. Complexity and cosmic evolution"
 grid_steps: ["A1", "B3", "C2", "C3", "H"]
@@ -53,7 +53,7 @@ grid_h_says: "Treats consciousness as present in some degree in all matter."
 grid_h_cite: "The Phenomenon of Man (1955), Book One"
 grid_h_grade: "[IC]"
 grid_h_basis: "review"
-anabranch_steps: ["T1", "T3", "T4", "T6", "T7", "T8"]
+anabranch_steps: ["T1", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "qualifies"
 anabranch_t1_says: "Holds that the universe conserves persons through their convergence on Omega."
 anabranch_t1_cite: "The Phenomenon of Man (1955; Eng. 1959), Book Four 'Survival', ch. II 'Beyond the Collective: the Hyper-Personal'"
@@ -69,6 +69,11 @@ anabranch_t4_says: "Holds that evolution is an ascent towards consciousness alon
 anabranch_t4_cite: "The Phenomenon of Man (1955), as quoted in Medawar, Mind 70(277) (1961), p. 103"
 anabranch_t4_grade: "[IC]"
 anabranch_t4_basis: "review"
+anabranch_t5: "affirms"
+anabranch_t5_says: "Each soul, carrying its consciousness, breaks away to join a converging collectivity of consciousnesses at Omega; force named radial energy and Omega."
+anabranch_t5_cite: "The Phenomenon of Man (1955; Eng. 1959), Book Four, ch. II 'Beyond the Collective: the Hyper-Personal', as quoted in Medawar, Mind 70(277) (1961): 99-106; page not checked"
+anabranch_t5_grade: "[TBV]"
+anabranch_t5_basis: "review"
 anabranch_t6: "affirms"
 anabranch_t6_says: "(a) Holds that evolution converges on Omega; (b) holds that it ends in a harmonised collectivity of consciousnesses, unity with complexity."
 anabranch_t6_cite: "The Phenomenon of Man (1955), closing chapters on Omega, as paraphrased in Medawar, Mind 70(277) (1961), pp. 104-105"
@@ -84,6 +89,11 @@ anabranch_t8_says: "(b) Describes the Noosphere as a collective envelope of thou
 anabranch_t8_cite: "The Phenomenon of Man (1955), Book Four"
 anabranch_t8_grade: "[TBV]"
 anabranch_t8_basis: "review"
+anabranch_t9: "qualifies"
+anabranch_t9_says: "(a) Thought forms one envelope over the whole Earth, joined at planetary scale with no grounding in place; (c) form: the noosphere, converging on Omega."
+anabranch_t9_cite: "The Phenomenon of Man (1955; Eng. 1959), Books Three and Four; page not checked"
+anabranch_t9_grade: "[IC]"
+anabranch_t9_basis: "review"
 ---
 
 Pierre Teilhard de Chardin (1955; edition cited 1959). *The Phenomenon of Man*. Éditions du Seuil; English: Collins.
@@ -94,7 +104,7 @@ The work is on Michael Haupt's reading for the evolution of consciousness [MS].
 
 The [[research/evolution-of-consciousness/library|library]] codes it as a canon work in theology, with evidence type E4 and claim codes A1, B3, C2, C3, H.
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it qualifies T1; it qualifies T3; it affirms T4; it affirms T6; it is silent on T7; it qualifies T8.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it qualifies T1; it qualifies T3; it affirms T4; it affirms T5; it affirms T6; it is silent on T7; it qualifies T8; it qualifies T9.
 
 The [[research/evolution-of-consciousness/grid|claim grid]] codes its positions on the claim chain: it affirms A1, B3, C2, C3 and H.
 
@@ -105,9 +115,11 @@ The [[research/evolution-of-consciousness/grid|claim grid]] codes its positions 
 - [[research/evolution-of-consciousness/anabranch/t1-consciousness-exists-beyond-the-body|T1. Consciousness exists beyond the body]]
 - [[research/evolution-of-consciousness/anabranch/t3-the-brain-filters-consciousness|T3. The brain filters consciousness]]
 - [[research/evolution-of-consciousness/anabranch/t4-the-universe-strives|T4. The universe strives towards higher expressions]]
+- [[research/evolution-of-consciousness/anabranch/t5-everyone-takes-part|T5. Everyone takes part]]
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
+- [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
 
 <script type="application/ld+json">
 {

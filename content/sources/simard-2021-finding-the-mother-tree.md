@@ -20,7 +20,7 @@ standing: "Disputed by Karst et al. 2023 [IC]"
 on_seed_list: "yes"
 grade: "[TBV]"
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-11-27
 source_project: "BioConomy"
 grid_group: "7. Metacrisis and the mycelial turn"
 grid_steps: ["A1", "C3"]
@@ -34,7 +34,7 @@ grid_c3_says: "Describes forest networks with field results and metaphors of kin
 grid_c3_cite: "Finding the Mother Tree (2021), Epilogue 'The Mother Tree Project'"
 grid_c3_grade: "[IC]"
 grid_c3_basis: "review"
-anabranch_steps: ["T1", "T3", "T4", "T5", "T6", "T7", "T8"]
+anabranch_steps: ["T1", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "silent"
 anabranch_t1_says: "Does not take up whether consciousness exists beyond the body."
 anabranch_t1_cite: "Finding the Mother Tree (2021), whole work; section not checked"
@@ -70,6 +70,11 @@ anabranch_t8_says: "Describes forest networks with field results and metaphors o
 anabranch_t8_cite: "Finding the Mother Tree (2021), chapter not checked"
 anabranch_t8_grade: "[IC]"
 anabranch_t8_basis: "review"
+anabranch_t9: "qualifies"
+anabranch_t9_says: "(a) Sets her forest science beside Secwepemc teaching on Mother Trees and urges a forestry that draws on both; names no form for (c)."
+anabranch_t9_cite: "Finding the Mother Tree (2021), final chapter"
+anabranch_t9_grade: "[IC]"
+anabranch_t9_basis: "review"
 ---
 
 Suzanne Simard (2021). *Finding the Mother Tree: Discovering the Wisdom of the Forest*. Alfred A. Knopf, New York. UK edition, Allen Lane.
@@ -83,7 +88,9 @@ The [[research/evolution-of-consciousness/library|library]] codes it as an evide
 Glossary: [[glossary/a-e/common-mycorrhizal-network|Common Mycorrhizal Network]].
 
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it is silent on T7; it is silent on T8.
+On part (d) of T9, added on 27 November 2026, Anabranch run 13 finds the book silent on that part: it takes up forest ecology and forestry practice, with nothing on who does the repair, how evidence is shared or places of learning [TBV]. Its single T9 position stays qualifies.
+
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it is silent on T7; it is silent on T8; it qualifies T9.
 
 The [[research/evolution-of-consciousness/grid|claim grid]] codes its positions on the claim chain: it qualifies A1 and C3.
 
@@ -98,6 +105,7 @@ The [[research/evolution-of-consciousness/grid|claim grid]] codes its positions 
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
+- [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
 
 <script type="application/ld+json">
 {

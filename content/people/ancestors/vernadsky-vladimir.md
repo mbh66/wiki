@@ -11,7 +11,7 @@ tags:
   - noosphere
   - earth-system-science
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-11-26
 source_project: BioConomy
 source_documents: []
 epistemic_status: documented-fact
@@ -55,10 +55,11 @@ For the [[frameworks/time-framework|TIME Framework]] and the wiki's account of c
 
 - Vernadsky, V. I. (1926). *The Biosphere*. Complete English translation, Copernicus Books, 1998.
 - Vernadsky, V. I. (1945). "The Biosphere and the Noösphere." *American Scientist* 33(1): 1-12.
+- Oldfield, J. D. and Shaw, D. J. B. (2013). [[sources/oldfield-shaw-2013-vernadskii-biogeochemical-biosphere|V.I. Vernadskii and the development of biogeochemical understandings of the biosphere, c.1880s-1968]]. *British Journal for the History of Science* 46(2): 287-310.
 
 ## Provenance
 
-Written 2 September 2026 to give the wiki's three-sphere argument its primary-source anchor. Vernadsky is the figure whose scientific formulation of the biosphere and noosphere the wiki depends on for its geosphere / biosphere / noosphere stratigraphy; the page was created when that dependency became load-bearing for the BioHub-as-landing-point argument developed in the research memo of the same date.
+Written 2 September 2026 to give the wiki's three-sphere argument its primary-source anchor. Vernadsky is the figure whose scientific formulation of the biosphere and noosphere the wiki depends on for its geosphere / biosphere / noosphere stratigraphy; the page was created when that dependency became load-bearing for the BioHub-as-landing-point argument developed in the research memo of the same date. On 26 November 2026 Oldfield and Shaw's history of the biosphere concept (2013) was added to the sources.
 
 <script type="application/ld+json">
 {

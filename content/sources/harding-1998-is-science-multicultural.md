@@ -17,7 +17,7 @@ created: 2026-11-22
 updated: 2026-11-25
 source_project: "BioConomy"
 anabranch_group: "14. Knowledge, abstraction and place"
-anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8"]
+anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "silent"
 anabranch_t1_says: "Does not take up whether consciousness exists beyond the body."
 anabranch_t1_cite: "Is Science Multicultural? Postcolonialisms, Feminisms, and Epistemologies (1998), whole work; section not checked"
@@ -58,6 +58,11 @@ anabranch_t8_says: "Does not take up growth meeting its limits, or drawing on th
 anabranch_t8_cite: "Is Science Multicultural? Postcolonialisms, Feminisms, and Epistemologies (1998), whole work; section not checked"
 anabranch_t8_grade: "[TBV]"
 anabranch_t8_basis: "summary"
+anabranch_t9: "qualifies"
+anabranch_t9_says: "(a) Treats every science, modern science included, as a local knowledge system, and urges drawing on several; (b) warns absorption strips out their cultural content."
+anabranch_t9_cite: "Is Science Multicultural? (1998), concluding chapters on objectivity and method; p. 70 as quoted in the Project MUSE review"
+anabranch_t9_grade: "[IC]"
+anabranch_t9_basis: "abstract"
 ---
 
 Harding, S. (1998). *Is Science Multicultural? Postcolonialisms, Feminisms, and Epistemologies*. Indiana University Press, Bloomington and Indianapolis. x + 242 pp.
@@ -66,7 +71,7 @@ Sandra Harding argues that modern European science is one local knowledge system
 
 Ingrid Bartsch's review in Hypatia confirms this reading [IC]. On step T7 the book accepts that a portable science travelled, and holds that it remains a local system.
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7; it is silent on T8.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7; it is silent on T8; it qualifies T9.
 
 ## Cited by
 
@@ -78,6 +83,7 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
+- [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
 
 <script type="application/ld+json">
 {

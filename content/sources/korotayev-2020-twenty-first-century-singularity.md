@@ -21,10 +21,10 @@ standing: "Debated within big history; Modis reads similar series as logistic [I
 on_seed_list: "no"
 grade: "[IC]"
 created: 2026-11-20
-updated: 2026-11-25
+updated: 2026-11-26
 source_project: "BioConomy"
 anabranch_group: "12. Growth curves and limits"
-anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T8", "T9"]
+anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "silent"
 anabranch_t1_says: "Does not take up whether consciousness exists beyond the body."
 anabranch_t1_cite: "The Twenty-First-Century Singularity in the Big History Perspective (2020), whole work; section not checked"
@@ -55,6 +55,11 @@ anabranch_t6_says: "Does not take up whether the universe has a direction toward
 anabranch_t6_cite: "The Twenty-First-Century Singularity in the Big History Perspective (2020), whole work; section not checked"
 anabranch_t6_grade: "[TBV]"
 anabranch_t6_basis: "summary"
+anabranch_t7: "qualifies"
+anabranch_t7_says: "(c) Fits hyperbolic functions to Kurzweil's and Panov's series of evolutionary milestones, reading the singularity as an inflection point; names no mode of thought."
+anabranch_t7_cite: "The 21st Century Singularity and Global Futures (2020), ch. 2, pp. 19-75, abstract"
+anabranch_t7_grade: "[TBV]"
+anabranch_t7_basis: "abstract"
 anabranch_t8: "qualifies"
 anabranch_t8_says: "Fits the long macroevolutionary series to a singularity near 2027 to 2029, read as an inflection point before long-term slowdown; no Noosphere."
 anabranch_t8_cite: "The 21st Century Singularity and Global Futures (2020), ch. 2, pp. 19-75"
@@ -77,7 +82,7 @@ The wiki takes from it the main published reading of the long series as accelera
 
 The [[research/evolution-of-consciousness/library|library]] codes it as an evidence work in big history, with evidence type E3 and claim codes B3.
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it qualifies T4; it is silent on T5; it is silent on T6; it qualifies T8; it is silent on T9.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it qualifies T4; it is silent on T5; it is silent on T6; it qualifies T7; it qualifies T8; it is silent on T9.
 
 ## Cited by
 
@@ -88,6 +93,7 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t4-the-universe-strives|T4. The universe strives towards higher expressions]]
 - [[research/evolution-of-consciousness/anabranch/t5-everyone-takes-part|T5. Everyone takes part]]
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
+- [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
 - [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
 

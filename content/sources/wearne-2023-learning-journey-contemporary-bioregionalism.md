@@ -16,7 +16,7 @@ standing: "Open access; written by sustainability researchers independent of the
 on_seed_list: "no"
 grade: "[TBV]"
 created: 2026-11-22
-updated: 2026-11-25
+updated: 2026-11-27
 source_project: "BioConomy"
 anabranch_group: "13. Place and bioregionalism"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -72,6 +72,8 @@ Wearne, S., Hubbard, E., Jónás, K. and Wilke, M. (2023). *A learning journey i
 The authors interviewed leading bioregional thinkers and practitioners across seven countries and analysed the interviews reflexively [TBV]. They describe a new wave they call bioregioning [TBV]. In their account it holds knowledge tied to a place in dialogue with general knowledge drawn from exchange between places, and so avoids both isolated localism and imported global best practice [TBV]. They find the movement engaging the critiques bioregionalism has drawn, including its record with Indigenous worldviews, and they name its risks, among them sidelining decolonial alternatives and attracting ethno-nationalists [TBV].
 
 On step T9 the article is the closest statement of part (a) in print from outside the network. It affirms the step, at Michael Haupt's ruling of 25 November 2026; it says bioregioning might open just pathways, and names the risks. The interviewees include Joe Brewer, whose design pathway the BioConomy network has adopted, and Daniel Christian Wahl. The [[glossary/a-e/bioregionalism|bioregionalism]] entry gives the wider tradition.
+
+On part (d) of T9, added on 27 November 2026, Anabranch run 13 finds that the article qualifies on (d4) and (d5): bioregional practitioners learn within and between places through networks, with risks named, and the article is silent on who else does the repair [TBV]. At Michael Haupt's ruling of 27 November 2026 its single T9 position stays affirms [MS].
 
 The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it is silent on T7; it is silent on T8; it affirms T9.
 

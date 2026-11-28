@@ -1,0 +1,99 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.hasTag("concern")
+    - draft != true
+    - polity == "ca"
+formulas:
+  concern: file.asLink(title)
+properties:
+  formula.concern:
+    displayName: Concern
+  concern_id:
+    displayName: ID
+  polity_name:
+    displayName: Polity
+  domain_label:
+    displayName: Domain
+  rank_in_domain:
+    displayName: Rank in domain
+  rank_overall:
+    displayName: Rank overall
+  share:
+    displayName: Share (%)
+  measure:
+    displayName: Measure
+  survey:
+    displayName: Survey
+  fieldwork:
+    displayName: Fieldwork
+  share_prior:
+    displayName: Prior
+  trend:
+    displayName: Trend
+  age_split:
+    displayName: Age split
+  other_splits:
+    displayName: Other splits
+  eu_range:
+    displayName: Member-state range
+  stale:
+    displayName: Stale
+  grade:
+    displayName: Grade
+  last_checked:
+    displayName: Last checked
+views:
+  - type: table
+    name: By domain
+    groupBy:
+      property: domain_label
+      direction: ASC
+    order:
+      - formula.concern
+      - rank_in_domain
+      - rank_overall
+      - share
+      - measure
+      - survey
+      - stale
+      - grade
+    sort:
+      - property: rank_in_domain
+        direction: ASC
+  - type: table
+    name: Trend
+    order:
+      - formula.concern
+      - domain_label
+      - share
+      - share_prior
+      - trend
+      - fieldwork
+    sort:
+      - property: share
+        direction: DESC
+  - type: table
+    name: Splits
+    order:
+      - formula.concern
+      - domain_label
+      - share
+      - age_split
+      - other_splits
+    sort:
+      - property: share
+        direction: DESC
+  - type: table
+    name: Awaiting enrichment
+    filters:
+      and:
+        - grade != "[IC]"
+    order:
+      - formula.concern
+      - survey
+      - grade
+      - last_checked
+    sort:
+      - property: title
+        direction: ASC

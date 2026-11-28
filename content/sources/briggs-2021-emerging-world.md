@@ -60,7 +60,7 @@ grid_h2_says: "Holds that intuition brings non-local knowledge past senses and m
 grid_h2_cite: "Emerging World (2021), ch. 6, pp. 197, 220"
 grid_h2_grade: "[TBV]"
 grid_h2_basis: "text"
-anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8"]
+anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "qualifies"
 anabranch_t1_says: "Poses the after-death question and reports traditions that hold awareness survives the body, leaving it conditional; science, he says, cannot verify them."
 anabranch_t1_cite: "Emerging World (2021), ch. 2, pp. 80-81"
@@ -101,6 +101,11 @@ anabranch_t8_says: "Expects a critical mass of people to carry society into Plan
 anabranch_t8_cite: "Emerging World (2021), ch. 5, pp. 160, 182"
 anabranch_t8_grade: "[TBV]"
 anabranch_t8_basis: "text"
+anabranch_t9: "qualifies"
+anabranch_t9_says: "(a, planetary scale) Calls for a planetary consciousness joining ancient wisdom and modern science, ungrounded in place; (b) a good future needs enough people to change."
+anabranch_t9_cite: "Emerging World (2021), Part II, chapters 'The End of an Era', 'Seven Markers' and 'Emerging World'; pages not checked"
+anabranch_t9_grade: "[TBV]"
+anabranch_t9_basis: "review"
 ---
 
 Roger P. Briggs (2021). *Emerging World: The Evolution of Consciousness and the Future of Humanity*. Atlantic Publishing Group, Ocala, FL. ISBN: 9781620238820.
@@ -113,7 +118,7 @@ The [[research/evolution-of-consciousness/library|library]] codes it as a canon 
 
 
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it qualifies T1; it affirms T2; it qualifies T3; it qualifies T4; it qualifies T5; it qualifies T6; it qualifies T7; it qualifies T8.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it qualifies T1; it affirms T2; it qualifies T3; it qualifies T4; it qualifies T5; it qualifies T6; it qualifies T7; it qualifies T8; it qualifies T9.
 
 The [[research/evolution-of-consciousness/grid|claim grid]] codes its positions on the claim chain: it affirms A2, A3, B3, C2 and H2; it qualifies H.
 
@@ -129,6 +134,7 @@ The [[research/evolution-of-consciousness/grid|claim grid]] codes its positions 
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
+- [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
 
 <script type="application/ld+json">
 {

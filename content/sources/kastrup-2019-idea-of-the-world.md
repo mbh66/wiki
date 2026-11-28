@@ -23,7 +23,12 @@ created: 2026-11-20
 updated: 2026-11-25
 source_project: "BioConomy"
 anabranch_group: "2. Philosophy of mind"
-anabranch_steps: ["T2", "T3", "T6", "T7", "T8", "T9"]
+anabranch_steps: ["T1", "T2", "T3", "T6", "T7", "T8", "T9"]
+anabranch_t1: "qualifies"
+anabranch_t1_says: "Holds consciousness universal and fundamental; at death the person's dissociated boundary ends and its inner life rejoins a broader mind."
+anabranch_t1_cite: "The Idea of the World (2019); the author's précis, APA Blog, 16 October 2019"
+anabranch_t1_grade: "[IC]"
+anabranch_t1_basis: "abstract"
 anabranch_t2: "silent"
 anabranch_t2_says: "Argues that reality is mental and that self-transcendence accompanies reduced brain function, with no claim that information reaches minds by unexplained routes."
 anabranch_t2_cite: "The Idea of the World (2019), Parts II and IV, as described by the author; chapter not checked"
@@ -66,11 +71,12 @@ The wiki takes from it a current idealist account that recasts filter language a
 
 The [[research/evolution-of-consciousness/library|library]] codes it as a canon work in philosophy of mind, with evidence type E4 and claim codes H.
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T2; it qualifies T3; it is silent on T6; it is silent on T7; it is silent on T8; it is silent on T9.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it qualifies T1; it is silent on T2; it qualifies T3; it is silent on T6; it is silent on T7; it is silent on T8; it is silent on T9.
 
 ## Cited by
 
 - [[research/evolution-of-consciousness/library|The Evolution of Consciousness: A Graded Library]]
+- [[research/evolution-of-consciousness/anabranch/t1-consciousness-exists-beyond-the-body|T1. Consciousness exists beyond the body]]
 - [[research/evolution-of-consciousness/anabranch/t2-information-arrives|T2. Information arrives that Material Consciousness has not explained]]
 - [[research/evolution-of-consciousness/anabranch/t3-the-brain-filters-consciousness|T3. The brain filters consciousness]]
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]

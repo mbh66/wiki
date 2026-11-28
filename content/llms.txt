@@ -184,6 +184,11 @@ Full concepts index: https://wiki.bioconomy.earth/concepts/
 - [Oceania: Community Catchment Cases](https://wiki.bioconomy.earth/cases/catchments/oceania/): The regional narrative for the 4 Oceania cases, with a table of them
 - [Currency Case Register](https://wiki.bioconomy.earth/cases/currencies/): One page per currency, voucher, warehouse receipt or token tied to grain, land, carbon or ecological work, with comparison currencies, coded for backing, measurement, design principles, institutional fit, outcomes, failure and evidence, with the coding rules and the basis for every score
 
+## Concerns
+
+- [Concerns Register](https://wiki.bioconomy.earth/concerns/): What the publics of the EU, the UK, the US, Canada, Australia, New Zealand and South Africa name as their main concerns, by domain, with measures, trackers, grades and limits
+- [The Concerns Lens](https://wiki.bioconomy.earth/concerns/lens/): The wiki's own reading of each concern family, applying the 1937 propaganda checklist and testing the fixes offered against the crisis-and-solution pattern
+
 ## Investors
 
 - [Nature Performance Bond Investor Register](https://wiki.bioconomy.earth/investors/): Banks, investors, insurers, development finance institutions and outcome funders documented in 22 nature performance deals since 2016, in three tiers, with one page per institution

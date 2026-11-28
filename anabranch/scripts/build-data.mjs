@@ -278,6 +278,12 @@ function thesisCell(fm, step, where) {
   }
 }
 
+// Display labels for groups on the site, keyed by the controlled value in the source pages
+// (Michael Haupt, 28 November 2026).
+const GROUP_LABELS = {
+  "9. Critics of the sequence": "9. Critics of the stage sequence (Major Evolutionary Transitions)",
+}
+
 const sources = []
 for (const page of pages(join(WIKI, "sources"))) {
   const { fm } = page
@@ -301,7 +307,7 @@ for (const page of pages(join(WIKI, "sources"))) {
     title: fm.title,
     author: fm.author || "",
     year: fm.year ?? null,
-    group: group || "Ungrouped",
+    group: GROUP_LABELS[group] || group || "Ungrouped",
     seedList: fm.on_seed_list === "yes" || fm.on_seed_list === true,
     link: fm.url || null,
     wikiUrl: page.url,

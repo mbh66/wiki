@@ -16,7 +16,7 @@ standing: "The founding statement of the local trap critique [IC]"
 on_seed_list: "no"
 grade: "[IC]"
 created: 2026-11-20
-updated: 2026-11-25
+updated: 2026-11-27
 source_project: "BioConomy"
 anabranch_group: "13. Place and bioregionalism"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -74,6 +74,8 @@ Mark Purcell and J. Christopher Brown name and argue against what they call the 
 The paper founded a line of critique that geographers and planners have taken up widely [IC]. Born and Purcell (2006) extended it to food systems and the call to eat local [IC].
 
 The wiki records the paper as a qualification on step T9, part (b). Read in full, it allows that a local arrangement can lead to good outcomes, as a honey project on undisturbed forest likely would, and denies only that any scale is better in itself [IC]. The authors write that their critique leaves room for localisation, judged case by case [IC]. Michael Haupt moved the paper from a dissent on 25 November 2026, after Anabranch run 9 [MS].
+
+On part (d) of T9, added on 27 November 2026, Anabranch run 13 finds that the paper qualifies on (d2): no scale is just or sustainable in itself, and outcomes depend on whom a scale empowers [IC]. Its single T9 position stays qualifies.
 
 The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it is silent on T7; it is silent on T8; it qualifies T9.
 

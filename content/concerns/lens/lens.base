@@ -1,0 +1,60 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.hasTag("lens")
+    - draft != true
+formulas:
+  card: file.asLink(title)
+properties:
+  formula.card:
+    displayName: Card
+  family:
+    displayName: Family
+  domains:
+    displayName: Domain
+  pattern_fit:
+    displayName: Fit to the pattern
+  concern_ids:
+    displayName: Concerns
+  solutions:
+    displayName: Solutions
+  updated:
+    displayName: Updated
+views:
+  - type: table
+    name: By domain
+    groupBy:
+      property: domains
+      direction: ASC
+    order:
+      - formula.card
+      - pattern_fit
+      - concern_ids
+      - solutions
+    sort:
+      - property: title
+        direction: ASC
+  - type: table
+    name: By fit
+    groupBy:
+      property: pattern_fit
+      direction: ASC
+    order:
+      - formula.card
+      - domains
+      - solutions
+    sort:
+      - property: title
+        direction: ASC
+  - type: table
+    name: By device
+    groupBy:
+      property: file.tags
+      direction: ASC
+    order:
+      - formula.card
+      - pattern_fit
+      - domains
+    sort:
+      - property: title
+        direction: ASC

@@ -23,7 +23,7 @@ created: 2026-11-20
 updated: 2026-11-25
 source_project: "BioConomy"
 anabranch_group: "2. Philosophy of mind"
-anabranch_steps: ["T1", "T2", "T4", "T5", "T7", "T8", "T9"]
+anabranch_steps: ["T1", "T2", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "silent"
 anabranch_t1_says: "Does not take up whether consciousness exists beyond the body."
 anabranch_t1_cite: "Mind and Cosmos (2012), whole work; section not checked"
@@ -44,6 +44,11 @@ anabranch_t5_says: "Does not take up whether every individual takes part in a co
 anabranch_t5_cite: "Mind and Cosmos (2012), whole work; section not checked"
 anabranch_t5_grade: "[TBV]"
 anabranch_t5_basis: "summary"
+anabranch_t6: "qualifies"
+anabranch_t6_says: "Proposes a natural teleology biasing the universe towards life and mind; the direction is towards consciousness and value, and it names no wholeness."
+anabranch_t6_cite: "Mind and Cosmos (2012), chapters on cognition and value; chapters not checked"
+anabranch_t6_grade: "[IC]"
+anabranch_t6_basis: "review"
 anabranch_t7: "silent"
 anabranch_t7_says: "Does not take up a turn from place-based towards abstract thinking, or place-based thinking carrying on beside it."
 anabranch_t7_cite: "Mind and Cosmos (2012), whole work; section not checked"
@@ -71,7 +76,7 @@ The wiki takes from it the strongest recent philosophical case for a direction b
 
 The [[research/evolution-of-consciousness/library|library]] codes it as a canon work in philosophy of mind, with evidence type E4 and claim codes B3, H.
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it affirms T4; it is silent on T5; it is silent on T7; it is silent on T8; it is silent on T9.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it affirms T4; it is silent on T5; it qualifies T6; it is silent on T7; it is silent on T8; it is silent on T9.
 
 ## Cited by
 
@@ -80,6 +85,7 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t2-information-arrives|T2. Information arrives that Material Consciousness has not explained]]
 - [[research/evolution-of-consciousness/anabranch/t4-the-universe-strives|T4. The universe strives towards higher expressions]]
 - [[research/evolution-of-consciousness/anabranch/t5-everyone-takes-part|T5. Everyone takes part]]
+- [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
 - [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]

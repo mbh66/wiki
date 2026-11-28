@@ -1,0 +1,134 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.hasTag("concern")
+    - draft != true
+formulas:
+  concern: file.asLink(title)
+properties:
+  formula.concern:
+    displayName: Concern
+  concern_id:
+    displayName: ID
+  polity_name:
+    displayName: Polity
+  domain_label:
+    displayName: Domain
+  rank_in_domain:
+    displayName: Rank in domain
+  rank_overall:
+    displayName: Rank overall
+  share:
+    displayName: Share (%)
+  measure:
+    displayName: Measure
+  survey:
+    displayName: Survey
+  fieldwork:
+    displayName: Fieldwork
+  share_prior:
+    displayName: Prior
+  trend:
+    displayName: Trend
+  age_split:
+    displayName: Age split
+  other_splits:
+    displayName: Other splits
+  eu_range:
+    displayName: Member-state range
+  stale:
+    displayName: Stale
+  grade:
+    displayName: Grade
+  last_checked:
+    displayName: Last checked
+views:
+  - type: table
+    name: By polity
+    groupBy:
+      property: polity_name
+      direction: ASC
+    order:
+      - formula.concern
+      - domain_label
+      - rank_in_domain
+      - share
+      - measure
+      - survey
+      - trend
+      - grade
+    sort:
+      - property: rank_in_domain
+        direction: ASC
+  - type: table
+    name: By domain
+    groupBy:
+      property: domain_label
+      direction: ASC
+    order:
+      - formula.concern
+      - polity_name
+      - rank_in_domain
+      - share
+      - measure
+      - survey
+      - grade
+    sort:
+      - property: rank_in_domain
+        direction: ASC
+  - type: table
+    name: By measure
+    groupBy:
+      property: measure
+      direction: ASC
+    order:
+      - formula.concern
+      - polity_name
+      - domain_label
+      - share
+      - survey
+      - grade
+    sort:
+      - property: share
+        direction: DESC
+  - type: table
+    name: By last check
+    order:
+      - formula.concern
+      - polity_name
+      - survey
+      - fieldwork
+      - stale
+      - grade
+      - last_checked
+    sort:
+      - property: last_checked
+        direction: ASC
+  - type: table
+    name: Stale rows
+    filters:
+      and:
+        - stale == true
+    order:
+      - formula.concern
+      - polity_name
+      - survey
+      - fieldwork
+      - grade
+    sort:
+      - property: title
+        direction: ASC
+  - type: table
+    name: Awaiting enrichment
+    filters:
+      and:
+        - grade != "[IC]"
+    order:
+      - formula.concern
+      - polity_name
+      - survey
+      - grade
+      - last_checked
+    sort:
+      - property: title
+        direction: ASC

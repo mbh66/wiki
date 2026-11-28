@@ -15,10 +15,10 @@ standing: "Reviewed in The Qualitative Report [TBV]"
 on_seed_list: "no"
 grade: "[TBV]"
 created: 2026-11-20
-updated: 2026-11-25
+updated: 2026-11-27
 source_project: "BioConomy"
 anabranch_group: "8. Traditions and testimony"
-anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8"]
+anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "silent"
 anabranch_t1_says: "Does not take up whether consciousness exists beyond the body."
 anabranch_t1_cite: "Research Is Ceremony (2008), whole work; section not checked"
@@ -59,6 +59,11 @@ anabranch_t8_says: "Does not take up growth meeting its limits, or drawing on th
 anabranch_t8_cite: "Research Is Ceremony (2008), whole work; section not checked"
 anabranch_t8_grade: "[TBV]"
 anabranch_t8_basis: "summary"
+anabranch_t9: "qualifies"
+anabranch_t9_says: "(a) Sets out a relational Indigenous research paradigm in its own terms and places it alongside dominant research methods where they fit."
+anabranch_t9_cite: "Research Is Ceremony (2008), p. 62, as cited in Hollingsworth's review, Canadian Journal for the Study of Adult Education 23(2), 2011"
+anabranch_t9_grade: "[TBV]"
+anabranch_t9_basis: "review"
 ---
 
 Shawn Wilson (2008). *Research Is Ceremony: Indigenous Research Methods*. Fernwood Publishing, Black Point, Nova Scotia [IC]. [Library of Congress contents](https://catdir.loc.gov/catdir/toc/fy1002/2008431436.html).
@@ -69,7 +74,9 @@ A review in *The Qualitative Report* presents it as a guide for qualitative rese
 
 The wiki takes from it an Indigenous scholar's own account of a continuing way of knowing, in his own terms [TBV].
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7; it is silent on T8.
+On part (d) of T9, added on 27 November 2026, Anabranch run 13 finds that the book qualifies on (d3), read in its own terms: research is accountable to relationships with people and land, and the book is silent on the other links [TBV]. Its single T9 position stays qualifies.
+
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7; it is silent on T8; it qualifies T9.
 
 ## Cited by
 
@@ -81,6 +88,7 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
+- [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
 
 <script type="application/ld+json">
 {

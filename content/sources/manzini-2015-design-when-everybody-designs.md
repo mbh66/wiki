@@ -14,7 +14,7 @@ standing: "A standard text in design for social innovation; independent of the B
 on_seed_list: "no"
 grade: "[TBV]"
 created: 2026-11-22
-updated: 2026-11-25
+updated: 2026-11-27
 source_project: "BioConomy"
 anabranch_group: "15. Commons, peer production and cosmo-localism"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -70,6 +70,8 @@ Manzini, E. (2015). *Design, When Everybody Designs: An Introduction to Design f
 Ezio Manzini describes social innovation as people redesigning how they live and work, with design experts in support [TBV]. He sets out a scenario of small, local, open and connected initiatives, and names the culture behind it cosmopolitan localism, which joins the local and the global [TBV]. He warns against a closed, insular localism [TBV].
 
 Liodaki et al. (2025) name the book as the origin of the concept. Gideon Kossoff (2019) credits Wolfgang Sachs with the term in the 1990s; Sachs's own text has not been checked [TBV]. On step T9, run 7b codes the book as one of two works independent of the network that affirm part (a). Much of it is a design scenario, and the reading rests on one review.
+
+On part (d) of T9, added on 27 November 2026, Anabranch run 13 finds that the book qualifies on (d2) and (d4): small, local, open and connected initiatives drive social innovation and share their solutions across networks [TBV]. At Michael Haupt's ruling of 27 November 2026 its single T9 position stays affirms [MS].
 
 The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it is silent on T7; it is silent on T8; it affirms T9.
 

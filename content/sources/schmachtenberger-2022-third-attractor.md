@@ -40,7 +40,7 @@ grid_c4_says: "Holds that rivalry dynamics and current incentives block that pat
 grid_c4_cite: "In Search of the Third Attractor, Part 2, segments 'Hyper Agents' (00:15:06) and 'Great Game of Power' (00:26:55), with Part 1, segments 'Catastrophic Risk' (00:25:08), 'Perverse Incentives' (01:03:54) and 'Multipolar Traps' (01:29:03)"
 grid_c4_grade: "[TBV]"
 grid_c4_basis: "abstract"
-anabranch_steps: ["T1", "T3", "T4", "T5", "T6", "T7", "T8"]
+anabranch_steps: ["T1", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "silent"
 anabranch_t1_says: "Does not take up whether consciousness exists beyond the body."
 anabranch_t1_cite: "In Search of the Third Attractor (parts 1 and 2) (2022), whole work; section not checked"
@@ -76,6 +76,11 @@ anabranch_t8_says: "Calls for collective sensemaking and choice at the scale of 
 anabranch_t8_cite: "In Search of the Third Attractor (2022), Part 1, segment 'Sensemaking' (00:02:10), with Part 2, segment 'Education' (01:30:40)"
 anabranch_t8_grade: "[TBV]"
 anabranch_t8_basis: "abstract"
+anabranch_t9: "qualifies"
+anabranch_t9_says: "(a, b) Seeks a third attractor, coordination able to check catastrophe without consolidating power; names no place or shared knowledge, and guarantees no outcome."
+anabranch_t9_cite: "In Search of the Third Attractor (2022), Rebel Wisdom interview; timestamp not checked; no independent account in print"
+anabranch_t9_grade: "[TBV]"
+anabranch_t9_basis: "summary"
 ---
 
 Daniel Schmachtenberger (2022). *In Search of the Third Attractor (parts 1 and 2)*. Rebel Wisdom, hosted by David Fuller. Part 1, August 2022; part 2, 23 August 2022.
@@ -90,7 +95,7 @@ Glossary: [[glossary/t-z/third-attractor|Third Attractor]].
 
 
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T3; it is silent on T4; it is silent on T5; it qualifies T6; it is silent on T7; it qualifies T8.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T3; it is silent on T4; it is silent on T5; it qualifies T6; it is silent on T7; it qualifies T8; it qualifies T9.
 
 The [[research/evolution-of-consciousness/grid|claim grid]] codes its positions on the claim chain: it affirms C2, C3 and C4.
 
@@ -105,6 +110,7 @@ The [[research/evolution-of-consciousness/grid|claim grid]] codes its positions 
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
+- [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
 
 <script type="application/ld+json">
 {

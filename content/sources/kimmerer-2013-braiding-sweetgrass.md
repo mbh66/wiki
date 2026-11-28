@@ -20,7 +20,7 @@ standing: "[TBV]"
 on_seed_list: "no"
 grade: "[TBV]"
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-11-27
 source_project: "BioConomy"
 anabranch_group: "13. Place and bioregionalism"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -78,6 +78,8 @@ In brief: Potawatomi teaching and botany on reciprocity [TBV].
 How the work is received in its own field is still to be checked [TBV].
 
 The [[research/evolution-of-consciousness/library|library]] codes it as a context work in botany, with evidence type E5 and claim codes A1, C3.
+
+On part (d) of T9, added on 27 November 2026, Anabranch run 13 finds that the book qualifies on (d3) and (d5), read in its own terms: Kimmerer teaches the reciprocity learned from land and from Indigenous knowledge beside her ecology, and the book is silent on who does the repair at scale [IC]. Its single T9 position stays qualifies.
 
 The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7; it is silent on T8; it qualifies T9.
 

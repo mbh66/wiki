@@ -14,10 +14,10 @@ standing: "A standard work in political science and anthropology, widely reviewe
 on_seed_list: "no"
 grade: "[TBV]"
 created: 2026-11-22
-updated: 2026-11-25
+updated: 2026-11-27
 source_project: "BioConomy"
 anabranch_group: "14. Knowledge, abstraction and place"
-anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8"]
+anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "silent"
 anabranch_t1_says: "Does not take up whether consciousness exists beyond the body."
 anabranch_t1_cite: "Seeing Like a State (1998), whole work; section not checked"
@@ -58,6 +58,11 @@ anabranch_t8_says: "Does not take up growth meeting its limits, or drawing on th
 anabranch_t8_cite: "Seeing Like a State (1998), whole work; section not checked"
 anabranch_t8_grade: "[TBV]"
 anabranch_t8_basis: "summary"
+anabranch_t9: "qualifies"
+anabranch_t9_says: "(a, b) Schemes that ignore metis fail; argues for plastic, decentralised institutions shaped by metis beside formal knowledge, and claims no joining under way now."
+anabranch_t9_cite: "Seeing Like a State (1998), ch. 9 on metis; concluding chapter on institutions that make room for metis"
+anabranch_t9_grade: "[IC]"
+anabranch_t9_basis: "review"
 ---
 
 Scott, J. C. (1998). *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed*. Yale University Press, New Haven.
@@ -66,7 +71,9 @@ James C. Scott argues that states simplify what they govern, so that it can be c
 
 Reviews by Cass Sunstein and others confirm this reading [IC]. On the Anabranch layer it speaks to the turn towards general, measurable knowledge on step T7, which it dates late, and to the persistence of metis beside it.
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7; it is silent on T8.
+On part (d) of T9, added on 27 November 2026, Anabranch run 13 finds that the book qualifies on (d2) and (d3): state schemes fail where they override the practical knowledge of a place, and the book is silent on sharing evidence and on places of learning [IC]. Its single T9 position stays qualifies.
+
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7; it is silent on T8; it qualifies T9.
 
 ## Cited by
 
@@ -78,6 +85,7 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
+- [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
 
 <script type="application/ld+json">
 {

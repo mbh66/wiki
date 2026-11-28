@@ -18,7 +18,7 @@ created: 2026-11-20
 updated: 2026-11-25
 source_project: "BioConomy"
 anabranch_group: "9. Critics of the sequence"
-anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T7", "T8", "T9"]
+anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
 anabranch_t1: "silent"
 anabranch_t1_says: "Does not take up whether consciousness exists beyond the body."
 anabranch_t1_cite: "Remarkable Facts (2012), whole work; section not checked"
@@ -44,6 +44,11 @@ anabranch_t5_says: "Does not take up whether every individual takes part in a co
 anabranch_t5_cite: "Remarkable Facts (2012), whole work; section not checked"
 anabranch_t5_grade: "[TBV]"
 anabranch_t5_basis: "summary"
+anabranch_t6: "dissents"
+anabranch_t6_says: "Rejects Nagel's demand that remarkable facts be probable; minds may be improbable byproducts, so the universe needs no teleological direction."
+anabranch_t6_cite: "Remarkable Facts, Boston Review, November/December 2012, pp. 50 to 55, sections 'Teleology' and 'Brute Facts'"
+anabranch_t6_grade: "[TBV]"
+anabranch_t6_basis: "text"
 anabranch_t7: "silent"
 anabranch_t7_says: "Does not take up a turn from place-based towards abstract thinking, or place-based thinking carrying on beside it."
 anabranch_t7_cite: "Remarkable Facts (2012), whole work; section not checked"
@@ -69,7 +74,7 @@ Later commentators treat the review as one of the most useful on the substance o
 
 The wiki takes from it the main reasoned rejection of a striving built into nature [TBV].
 
-The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it dissents on T4; it is silent on T5; it is silent on T7; it is silent on T8; it is silent on T9.
+The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it dissents on T4; it is silent on T5; it dissents on T6; it is silent on T7; it is silent on T8; it is silent on T9.
 
 ## Cited by
 
@@ -78,6 +83,7 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t3-the-brain-filters-consciousness|T3. The brain filters consciousness]]
 - [[research/evolution-of-consciousness/anabranch/t4-the-universe-strives|T4. The universe strives towards higher expressions]]
 - [[research/evolution-of-consciousness/anabranch/t5-everyone-takes-part|T5. Everyone takes part]]
+- [[research/evolution-of-consciousness/anabranch/t6-the-trend-is-towards-wholeness|T6. The trend is towards wholeness]]
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
 - [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]

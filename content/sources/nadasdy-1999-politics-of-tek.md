@@ -15,7 +15,7 @@ standing: "Widely cited in co-management research; the US National Park Service 
 on_seed_list: "no"
 grade: "[IC]"
 created: 2026-11-20
-updated: 2026-11-25
+updated: 2026-11-27
 source_project: "BioConomy"
 anabranch_group: "13. Place and bioregionalism"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -73,6 +73,8 @@ Nadasdy, an anthropologist now at Cornell University, draws on fieldwork with hu
 The paper is widely cited in co-management research and appears on the US National Park Service's page on traditional ecological knowledge [IC]. Nadasdy develops the argument at book length in *Hunters and Bureaucrats* (2003) [TBV].
 
 The wiki takes from it the leading critique of joining knowledge systems through existing institutions. It is coded in its own terms, as a study of power in knowledge-sharing, with no step of the thesis read into the knowledge it describes [TBV].
+
+On part (d) of T9, added on 27 November 2026, Anabranch run 13 finds that the paper qualifies on (d3) and (d4): local knowledge loses its meaning when it is broken into management data held by the state [IC]. Its single T9 position stays dissents.
 
 The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it is silent on T7; it is silent on T8; it dissents on T9.
 
