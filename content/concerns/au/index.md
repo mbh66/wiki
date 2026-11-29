@@ -1,14 +1,21 @@
 ---
-title: "Australia: What the Public Names as Its Main Concerns"
-description: "Australian concerns by domain from the Ipsos Issues Monitor (October 2026), with Lowy Institute Poll 2026 threat ratings as rated-concern figures."
-aliases: ["Australia concerns", "Australia concerns register"]
-tags: ["landing", "concerns", "au"]
+title: Australia
+description: Australian concerns by domain from the Ipsos Issues Monitor (October 2026), with Lowy Institute Poll 2026 threat ratings as rated-concern figures.
+aliases:
+  - Australia concerns
+  - Australia concerns register
+tags:
+  - landing
+  - concerns
+  - au
 created: 2026-11-28
 updated: 2026-11-28
-cssclasses: [hide-folder-listing]
-source_project: "BioConomy"
-source_documents: ["Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"]
-epistemic_status: "working-hypothesis"
+cssclasses:
+  - hide-folder-listing
+source_project: BioConomy
+source_documents:
+  - "Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"
+epistemic_status: working-hypothesis
 ---
 
 Each month the Ipsos Issues Monitor asks about 1,000 Australians on an online panel to choose the top three issues facing the nation from a list of nineteen [MS]. In October 2026 the cost of living led at 65%, unchanged from September, and housing was second at 38% [MS]. Petrol prices rose ten points to 26%, tying with crime and the economy for third [MS]. Ipsos gives no cause for the petrol rise. The register notes only that it falls within the period of high oil prices that the wiki's [[disruption/index|disruption snapshots]] date from the closure of the Strait of Hormuz.

@@ -1,14 +1,21 @@
 ---
-title: "South Africa: What the Public Names as Its Main Concerns"
-description: "South African concerns by domain from Afrobarometer Round 10 (face to face, June to July 2025), read beside the series in the wiki's South Africa on the Curve brief."
-aliases: ["South Africa concerns", "South Africa concerns register"]
-tags: ["landing", "concerns", "za"]
+title: South Africa
+description: South African concerns by domain from Afrobarometer Round 10 (face to face, June to July 2025), read beside the series in the wiki's South Africa on the Curve brief.
+aliases:
+  - South Africa concerns
+  - South Africa concerns register
+tags:
+  - landing
+  - concerns
+  - za
 created: 2026-11-28
 updated: 2026-11-28
-cssclasses: [hide-folder-listing]
-source_project: "BioConomy"
-source_documents: ["Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"]
-epistemic_status: "working-hypothesis"
+cssclasses:
+  - hide-folder-listing
+source_project: BioConomy
+source_documents:
+  - "Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"
+epistemic_status: working-hypothesis
 ---
 
 The newest national face-to-face figures for South Africa come from Afrobarometer Round 10. It interviewed 1,600 adult citizens between 28 June and 19 July 2025, each in the language of their choice [IC]. Fieldwork ended before 1 December 2025, so every South African row is marked stale. Afrobarometer reports that "Unemployment is the foremost problem that citizens want the government to address". Unemployment was cited by 55% of respondents, who could give up to three answers each [IC]. The next items were:

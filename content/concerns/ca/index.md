@@ -1,14 +1,21 @@
 ---
-title: "Canada: What the Public Names as Its Main Concerns"
-description: "Canadian concerns by domain from Abacus Data's recurring top-three issues question (October and November 2026), with regional splits and movement over the year."
-aliases: ["Canada concerns", "Canada concerns register"]
-tags: ["landing", "concerns", "ca"]
+title: Canada
+description: Canadian concerns by domain from Abacus Data's recurring top-three issues question (October and November 2026), with regional splits and movement over the year.
+aliases:
+  - Canada concerns
+  - Canada concerns register
+tags:
+  - landing
+  - concerns
+  - ca
 created: 2026-11-28
 updated: 2026-11-28
-cssclasses: [hide-folder-listing]
-source_project: "BioConomy"
-source_documents: ["Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"]
-epistemic_status: "working-hypothesis"
+cssclasses:
+  - hide-folder-listing
+source_project: BioConomy
+source_documents:
+  - "Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"
+epistemic_status: working-hypothesis
 ---
 
 Abacus Data asks Canadians to pick three issues from a list, and the rising cost of living leads by a wide margin. In the wave of 2 to 13 October 2026 (3,197 adults, online panel), 64% chose it [MS]. The November waves put it at 63% and then 67% [MS]. It ranks first in every region, from 61% in Quebec to 69% in Alberta [MS]. In April 2026, Abacus linked a rise in this concern to energy prices [MS].

@@ -1,14 +1,21 @@
 ---
-title: "United Kingdom: What the Public Names as Its Main Concerns"
-description: "British concerns by domain from the Ipsos Issues Index (November 2026), an unprompted monthly measure, with movement in 2026 on immigration, inflation and the NHS."
-aliases: ["United Kingdom concerns", "United Kingdom concerns register"]
-tags: ["landing", "concerns", "uk"]
+title: United Kingdom
+description: British concerns by domain from the Ipsos Issues Index (November 2026), an unprompted monthly measure, with movement in 2026 on immigration, inflation and the NHS.
+aliases:
+  - United Kingdom concerns
+  - United Kingdom concerns register
+tags:
+  - landing
+  - concerns
+  - uk
 created: 2026-11-28
 updated: 2026-11-28
-cssclasses: [hide-folder-listing]
-source_project: "BioConomy"
-source_documents: ["Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"]
-epistemic_status: "working-hypothesis"
+cssclasses:
+  - hide-folder-listing
+source_project: BioConomy
+source_documents:
+  - "Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"
+epistemic_status: working-hypothesis
 ---
 
 In the November 2026 Ipsos Issues Index, Britons named immigration and inflation as the joint biggest issues, each at 37% [MS]. Fieldwork ran from 4 to 10 November 2026, by telephone, among 1,025 adults in Great Britain. Ipsos states that "The answers are spontaneous responses, and participants are not prompted." The register therefore codes this tracker as `open-mip`. As the single most important issue, 22% chose immigration and 20% inflation [MS].

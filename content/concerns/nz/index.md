@@ -1,14 +1,21 @@
 ---
-title: "New Zealand: What the Public Names as Its Main Concerns"
-description: "New Zealand concerns by domain from the 35th Ipsos New Zealand Issues Monitor (19 to 27 October 2026), a pre-election wave, with movement since 2024."
-aliases: ["New Zealand concerns", "New Zealand concerns register"]
-tags: ["landing", "concerns", "nz"]
+title: New Zealand
+description: New Zealand concerns by domain from the 35th Ipsos New Zealand Issues Monitor (19 to 27 October 2026), a pre-election wave, with movement since 2024.
+aliases:
+  - New Zealand concerns
+  - New Zealand concerns register
+tags:
+  - landing
+  - concerns
+  - nz
 created: 2026-11-28
 updated: 2026-11-28
-cssclasses: [hide-folder-listing]
-source_project: "BioConomy"
-source_documents: ["Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"]
-epistemic_status: "working-hypothesis"
+cssclasses:
+  - hide-folder-listing
+source_project: BioConomy
+source_documents:
+  - "Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"
+epistemic_status: working-hypothesis
 ---
 
 New Zealanders choose the three most important issues facing the country from a list of twenty. In the 35th Ipsos Issues Monitor (19 to 27 October 2026, 1,008 adults, online panel), inflation and the cost of living led at 64% [MS]. Ipsos says this concern has risen gradually since February 2025 and has ranked first since February 2022 [MS].

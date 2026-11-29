@@ -1,14 +1,21 @@
 ---
-title: "United States: What the Public Names as Its Main Concerns"
-description: "American concerns by domain from Gallup's monthly most important problem question (October 2026), with Gallup's pre-midterm issue ratings as rated-concern figures."
-aliases: ["United States concerns", "United States concerns register"]
-tags: ["landing", "concerns", "us"]
+title: United States
+description: American concerns by domain from Gallup's monthly most important problem question (October 2026), with Gallup's pre-midterm issue ratings as rated-concern figures.
+aliases:
+  - United States concerns
+  - United States concerns register
+tags:
+  - landing
+  - concerns
+  - us
 created: 2026-11-28
 updated: 2026-11-28
-cssclasses: [hide-folder-listing]
-source_project: "BioConomy"
-source_documents: ["Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"]
-epistemic_status: "working-hypothesis"
+cssclasses:
+  - hide-folder-listing
+source_project: BioConomy
+source_documents:
+  - "Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"
+epistemic_status: working-hypothesis
 ---
 
 Asked without prompting to name the most important problem facing the country, Americans most often name the government. It stood at 26% in Gallup's survey of 1,200 adults, 1 to 19 October 2026 [MS]. Gallup reports that government has ranked first every month since November 2024 [MS]. Economic answers in October were inflation 17%, the economy in general 15%, fuel prices 7% and income inequality 2%. Gallup notes that taken together they exceed government [MS].

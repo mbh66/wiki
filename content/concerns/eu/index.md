@@ -1,14 +1,21 @@
 ---
-title: "European Union: What the Public Names as Its Main Concerns"
-description: "EU-27 concerns by domain from Standard Eurobarometer 105 (spring 2026) and the European Parliament's autumn 2025 survey, with member-state ranges and change since autumn 2025."
-aliases: ["European Union concerns", "European Union concerns register"]
-tags: ["landing", "concerns", "eu"]
+title: European Union
+description: EU-27 concerns by domain from Standard Eurobarometer 105 (spring 2026) and the European Parliament's autumn 2025 survey, with member-state ranges and change since autumn 2025.
+aliases:
+  - European Union concerns
+  - European Union concerns register
+tags:
+  - landing
+  - concerns
+  - eu
 created: 2026-11-28
 updated: 2026-11-28
-cssclasses: [hide-folder-listing]
-source_project: "BioConomy"
-source_documents: ["Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"]
-epistemic_status: "working-hypothesis"
+cssclasses:
+  - hide-folder-listing
+source_project: BioConomy
+source_documents:
+  - "Deep research report: Concerns Register, Citizen Concerns Across Seven Polities (28 November 2026)"
+epistemic_status: working-hypothesis
 ---
 
 Across the EU-27, rising prices, inflation and the cost of living lead the national list. Standard Eurobarometer 105 interviewed 26,415 people face to face between 12 March and 5 April 2026. Of these, 36% named the cost of living as one of the two most important issues facing their country, up from 31% in autumn 2025 [IC]. Next come the economic situation at 18%, the international situation at 14%, and housing and the conflict in the Middle East at 13% each [IC].
