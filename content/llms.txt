@@ -38,7 +38,7 @@ A page here is judged by what it produces. It should stay with a real place and 
 - [AI Quick-Engage](https://wiki.bioconomy.earth/essays/ai-quick-engage): Four prompts to copy into any deep-research AI platform alongside your own project documents
 - [PROUT and the BioConomy](https://wiki.bioconomy.earth/essays/prout-and-the-bioconomy): The relationship between Sarkar's Progressive Utilization Theory and the BioConomy framework
 
-## Concepts (49 entries)
+## Concepts (50 entries)
 
 Core coordination and economic concepts. Key entries:
 
@@ -68,6 +68,7 @@ Core coordination and economic concepts. Key entries:
 - [Exclusion from Water Finance](https://wiki.bioconomy.earth/concepts/exclusion-from-water-finance): How water funds, watershed payments and catchment bonds exclude rural land stewards, the evidence on poverty effects, and how far the violence-of-conservation literature supports calling it violence
 - [Bildung](https://wiki.bioconomy.earth/concepts/bildung): The lifelong formation of a person toward wider responsibility and freedom, and why it is ground zero for the BioConomy: as precondition, as developmental pathway and as formation in place
 - [Aesthetic Education](https://wiki.bioconomy.earth/concepts/aesthetic-education): The tradition from Shaftesbury through Goethe and the Humboldt brothers that joins the formation of persons to a relational science of nature
+- [Demand for Regeneration Skills](https://wiki.bioconomy.earth/concepts/demand-for-regeneration-skills): Graded evidence that demand for people who can restore land and water is growing: labour data, skills bottlenecks, land entering regenerative management, volunteer numbers, and the gaps in the data
 
 Full concepts index: https://wiki.bioconomy.earth/concepts/
 
