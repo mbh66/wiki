@@ -38,11 +38,12 @@ A page here is judged by what it produces. It should stay with a real place and 
 - [AI Quick-Engage](https://wiki.bioconomy.earth/essays/ai-quick-engage): Four prompts to copy into any deep-research AI platform alongside your own project documents
 - [PROUT and the BioConomy](https://wiki.bioconomy.earth/essays/prout-and-the-bioconomy): The relationship between Sarkar's Progressive Utilization Theory and the BioConomy framework
 
-## Concepts (50 entries)
+## Concepts (51 entries)
 
 Core coordination and economic concepts. Key entries:
 
 - [Commitment Pooling](https://wiki.bioconomy.earth/concepts/commitment-pooling): Binding forward promises as the basis for coordination and exchange
+- [Rights of Nature in Ecuador](https://wiki.bioconomy.earth/concepts/rights-of-nature-in-ecuador): The 2008 Constitution's rights of nature, the court rulings on forests and river flows, and the record of compliance
 - [Performance-Based Water Bonds](https://wiki.bioconomy.earth/concepts/performance-based-water-bonds): Capital-markets instrument converting restored catchment yield into bankable revenue
 - [Bioregional Economics](https://wiki.bioconomy.earth/concepts/bioregional-economics): Designing regenerative, cooperatively owned, place-based economies within carrying capacity
 - [Federated Cooperative Supply Chains](https://wiki.bioconomy.earth/concepts/federated-cooperative-supply-chains): How cooperatives retain and circulate value through federated structures
@@ -72,7 +73,7 @@ Core coordination and economic concepts. Key entries:
 
 Full concepts index: https://wiki.bioconomy.earth/concepts/
 
-## Frameworks (15 entries)
+## Frameworks (16 entries)
 
 - [The TIME Framework](https://wiki.bioconomy.earth/frameworks/time-framework): Tribal, Institutional, Market, and Emergent forms of human coordination
 - [The TIMN Framework](https://wiki.bioconomy.earth/frameworks/timn-framework): Ronfeldt's original formulation (Tribes, Institutions, Markets, Networks)
@@ -90,6 +91,7 @@ Full concepts index: https://wiki.bioconomy.earth/concepts/
 - [The Sequence and the Debt](https://wiki.bioconomy.earth/frameworks/sequence-and-the-debt): The production nodes of the four TIME forms (Farm, Guildhall, Factory, BioHub), the costs each pushed outside itself, who took them up, and the space reserved for place-based AI
 - [Farmer-Forger-Founder-Framer](https://wiki.bioconomy.earth/frameworks/farmer-forger-founder-framer): Four archetypes of production across the TIME sequence
 - [BioHub Establishment Requirements](https://wiki.bioconomy.earth/frameworks/biohub-establishment-requirements): Everything Life's two essays on bioregional economics require for a BioHub to establish
+- [The BioConomy Principles](https://wiki.bioconomy.earth/frameworks/bioconomy-principles): Ten working principles for reading law, money and institutions, with a test for when a law serves one
 
 ## Templates
 
