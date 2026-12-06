@@ -211,8 +211,9 @@ Full concepts index: https://wiki.bioconomy.earth/concepts/
 
 ## Tools
 
-- [AI tooling](https://wiki.bioconomy.earth/tools/ai/): Wiki extraction skill, Tax-to-Commons Policy Scan prompt and Catchment Dam and Initiative Scan
+- [AI tooling](https://wiki.bioconomy.earth/tools/ai/): Wiki extraction skill, Tax-to-Commons Policy Scan prompt, Already in Law Scan and Catchment Dam and Initiative Scan
 - [Tax-to-Commons Policy Scan](https://wiki.bioconomy.earth/tools/ai/tax-to-commons-policy-scan): Reusable prompt for scanning a jurisdiction's fiscal landscape against four documented tax-to-commons legal-mechanism classes
+- [Already in Law Scan](https://wiki.bioconomy.earth/tools/ai/already-in-law-scan): Deep research instructions that build a register of the law supporting nature-based solutions and the BioConomy principles in a bioregion, with evidence of use
 - [Catchment Dam and Initiative Scan](https://wiki.bioconomy.earth/tools/ai/catchment-dam-and-initiative-scan): Deep research instructions that turn a catchment's dam table into registers of dams and water initiatives
 - [BioPlace layer](https://wiki.bioconomy.earth/tools/bioplace/): BioPlace spatial tools documentation
 - [BioRegion layer](https://wiki.bioconomy.earth/tools/bioregion/): Tools for catchment- and landscape-scale work

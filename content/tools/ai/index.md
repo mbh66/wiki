@@ -21,6 +21,7 @@ These are not general-purpose AI tools. They are purpose-built capabilities conf
 
 - [[tools/ai/wiki-extraction|Wiki Extraction]]. Skill for extracting publishable wiki content from a Claude project knowledge base into structured markdown pages.
 - [[tools/ai/tax-to-commons-policy-scan|Tax-to-Commons Policy Scan]]. Reusable prompt for scanning a jurisdiction's fiscal landscape against the four documented tax-to-commons legal-mechanism classes.
+- [[tools/ai/already-in-law-scan|Already in Law Scan]]. Deep research instructions that build a register of the law already supporting nature-based solutions and the BioConomy principles in a bioregion, one row per provision, with evidence of whether each is used.
 - [[tools/ai/catchment-dam-and-initiative-scan|Catchment Dam and Initiative Scan]]. Deep research instructions that turn a table of a catchment's dams into registers of dams and water initiatives, and a brief on who stores, uses and protects the catchment's water.
 
 ## Related pages

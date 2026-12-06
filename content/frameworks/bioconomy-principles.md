@@ -125,6 +125,7 @@ In South Africa, at least, the law already speaks the language of trust, partici
 - [[concepts/tax-to-commons-pathways|Tax-to-Commons Pathways]]
 - [[concepts/rights-of-nature-in-ecuador|Rights of Nature in Ecuador]]
 - [[research/mountain-water-commons|Mountain Water Commons]]
+- [[tools/ai/already-in-law-scan|Already in Law Scan]]: the research instructions for building a register like the first one
 
 ## Sources
 
