@@ -12,7 +12,7 @@ design: "E3"
 on_seed_list: "no"
 grade: "[TBV]"
 created: 2026-11-13
-updated: 2026-11-25
+updated: 2026-12-08
 source_project: "BioConomy"
 anabranch_group: "12. Growth curves and limits"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -67,10 +67,13 @@ Perez, C. (2002). *Technological Revolutions and Financial Capital: The Dynamics
 
 Perez reads economic history since the 1770s as five great surges, each set off by a technological revolution and lasting about half a century. In the installation period financial capital funds the new infrastructure, and the boom ends in a frenzy and a crash. At the turning point that follows, institutions are rebuilt; in the deployment period production capital leads and the technology spreads, sometimes into a golden age. The wiki takes from the book its vocabulary for what a crash leaves behind and who decides its use. The [[research/dark-ai-and-the-place-based-inheritance|Dark AI brief]] tests one reading of it, finding that the postwar golden age ran largely through national institutions.
 
+[[sources/roehner-2003-perez-review|Roehner's review for EH.Net (2003)]] is favourable, and notes that the account is mostly a qualitative stylised narrative across five revolutions, a small number of cases for firm conclusions [IC].
+
 The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it is silent on T4; it is silent on T5; it is silent on T6; it qualifies T7; it qualifies T8; it is silent on T9.
 
 ## Cited by
 
+- [[concepts/cooperation-after-stress|Cooperation After Stress]]
 - [[research/dark-ai-and-the-place-based-inheritance|Dark AI and the Place-Based Inheritance]]
 - [[glossary/a-e/deployment-period|Deployment Period (glossary)]]
 - [[research/evolution-of-consciousness/anabranch/t1-consciousness-exists-beyond-the-body|T1. Consciousness exists beyond the body]]

@@ -3,7 +3,7 @@ title: Sensor-Response Money
 aliases: [sensor-response currency, SRM]
 tags: [concept, monetary-substrate, bioregional-economics, retention, sensor-response, s-curve, momentous-leap, three-lineages]
 created: 2026-09-18
-updated: 2026-11-07
+updated: 2026-12-08
 source_project: BioConomy Full
 source_documents:
   - Ryan Orbuch, Natural General Intelligence (September 2026)
@@ -60,7 +60,7 @@ This is the wayfinder role, currently held in the Overberg by the [Valley of Gra
 
 ## The Momentous Leap as substrate transition
 
-The S-curve deceleration phase is a substrate crisis. Most civilizations fail the crisis and repeat the cycle described by the reserve currency pattern. [[people/ancestors/sahtouris-elisabet|Elisabet Sahtouris's]] maturation frame reads directly onto this: juvenile civilizations consume their host; mature civilizations steward it. The substrate transition is the maturation event.
+The S-curve deceleration phase is a substrate crisis. Most civilizations fail the crisis and repeat the cycle described by the reserve currency pattern. The network borrows an image from [[people/ancestors/sahtouris-elisabet|Elisabet Sahtouris]], who described young ecosystems as competitive and mature ones as cooperative; ecologists dispute that pattern ([[sources/fukasawa-2020-inoculum-volume|Fukasawa and others 2020]]; [[sources/wardle-2004-ecosystem-retrogression|Wardle, Walker and Bardgett 2004]]). In the image's terms, the substrate transition is the maturation the network proposes [MS].
 
 The [[the-momentous-leap|Momentous Leap]] is the name for successfully navigating the crisis into a coordination form that does not repeat the pattern. Sensor-response money is the monetary mechanism by which the Leap becomes possible. It replaces the throughput-forcing substrate that the acceleration phase required with a retention-forcing substrate that the deceleration phase demands. If the Leap is not made in this cycle, the reserve currency pattern repeats, another vassal rises, and the substrate transition is deferred to the next crisis.
 

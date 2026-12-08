@@ -24,6 +24,7 @@ Ostrom's empirical demonstration that common-pool resources can be sustainably s
 
 ## Cited by
 
+- [[concepts/cooperation-after-stress|Cooperation After Stress]]
 - [[concepts/bioconomy-developmental-arc|The BioConomy Developmental Arc]]
 - [[frameworks/three-lineages|Throughput, Retention, Regenerative: The Three Lineages]]
 - [[research/growth-economics|Research Brief: The S-Curve Thesis]]

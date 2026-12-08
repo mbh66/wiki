@@ -88,6 +88,7 @@ The [[research/evolution-of-consciousness/grid|claim grid]] codes its positions 
 
 ## Cited by
 
+- [[concepts/cooperation-after-stress|Cooperation After Stress]]
 - [[research/evolution-of-consciousness/library|The Evolution of Consciousness: A Graded Library]]
 - [[research/evolution-of-consciousness/grid|The Evolution of Consciousness: What the Sources Share and Dispute]]
 - [[research/evolution-of-consciousness/anabranch/t1-consciousness-exists-beyond-the-body|T1. Consciousness exists beyond the body]]

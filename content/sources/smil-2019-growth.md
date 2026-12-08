@@ -14,7 +14,7 @@ standing: "Widely reviewed, in the Guardian, New Scientist and Physics World amo
 on_seed_list: "no"
 grade: "[IC]"
 created: 2026-11-20
-updated: 2026-11-26
+updated: 2026-12-08
 source_project: "BioConomy"
 anabranch_group: "12. Growth curves and limits"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -67,11 +67,13 @@ anabranch_t9_basis: "summary"
 
 Vaclav Smil (2019). *Growth: From Microorganisms to Megacities*. The MIT Press, Cambridge, MA. xxv + 634 pages. ISBN: 9780262042833.
 
-Smil, a distinguished professor emeritus at the University of Manitoba, surveys growth in four domains: living matter, energy, human artefacts, and populations, societies and economies [IC]. He finds S-shaped, confined growth common across them [IC]. In chapter 5 he fits a logistic curve to the territory of the Roman republic and empire, using data from Rein Taagepera (Figure 5.11) [TBV], and treats the course of civilisations in a section of its own [TBV]. His publisher's summary says that course encompasses both decline and renewal, and that the trajectory of modern civilisation remains uncertain [IC].
+Smil, a distinguished professor emeritus at the University of Manitoba, surveys growth in four domains: living matter, energy, human artefacts, and populations, societies and economies [IC]. He finds S-shaped, confined growth common across them [IC]. In chapter 5 he fits a logistic curve to the territory of the Roman republic and empire, using data from Rein Taagepera (Figure 5.11), whose caption shows an implied future trajectory from the fit [TBV until checked against the book], and treats the course of civilisations in a section of its own [TBV]. His publisher's summary says that course encompasses both decline and renewal, and that the trajectory of modern civilisation remains uncertain [IC].
 
 Reviewers draw out his caution about models. Physics World reports his example of four different growth curves that all fit Mozart's output well, yet project very different totals at age 50 [IC]. A catalogue review notes his argument that growth in a finite universe entails decline [IC].
 
-The wiki takes from it a careful user of logistic curves who doubts that a fit can show where a system now stands [TBV].
+In his preface Smil warns against any simplistic embrace of even the best statistical fits for long-term forecasting (p. xxiii); with the Mozart example reported independently by Physics World, the caution is [IC]. Michael Haupt's notes on the book (December 2026) also report Smil arguing that, without hindsight, one cannot know which part of a curve one is on while it is still unfolding, but give no page for it [TBV].
+
+The wiki takes from it a careful user of logistic curves who holds that a good fit describes the record and does not certify a forecast [IC], and who doubts that a fit can show where a system now stands [TBV until the passage is located].
 
 The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it qualifies T4; it is silent on T5; it is silent on T6; it qualifies T7; it qualifies T8; it is silent on T9.
 
@@ -86,6 +88,10 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
 - [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
+
+## Provenance
+
+Edited 8 December 2026 from Michael Haupt's notes on *Growth*: the preface's caution about statistical fits (p. xxiii) is added and graded [IC] with the Physics World report of the Mozart example; the claim that a system's position cannot be known in real time stays [TBV] until its page is located.
 
 <script type="application/ld+json">
 {
