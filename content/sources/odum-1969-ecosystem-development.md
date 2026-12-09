@@ -8,13 +8,13 @@ publisher: "Science 164(3877): 262-270"
 doi: "10.1126/science.164.3877.262"
 url: "https://doi.org/10.1126/science.164.3877.262"
 tags: ["source", "mycelium-and-the-human-curve", "succession"]
-subject: ["ecology", "growth"]
+subject: ["restoration", "coordination"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E4"
 finding: "Applies succession theory to land-use planning, proposing land be divided into productive, protective, compromise and urban compartments."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -29,6 +29,7 @@ The wiki uses it in *Mycelium and the Human Curve* as the source of the move fro
 ## Cited by
 
 - [[concepts/cooperation-after-stress|Cooperation After Stress]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

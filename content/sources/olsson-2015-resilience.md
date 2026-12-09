@@ -8,13 +8,13 @@ publisher: "Science Advances 1(4): e1400217"
 doi: "10.1126/sciadv.1400217"
 url: "https://www.science.org/doi/10.1126/sciadv.1400217"
 tags: ["source", "mycelium-and-the-human-curve", "resilience"]
-subject: ["philosophy", "ecology"]
+subject: ["political-ecology"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E4"
 finding: "Agency, conflict, knowledge and power are absent from resilience theory, which has not spread in the social sciences."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -27,6 +27,7 @@ The wiki uses it in *Mycelium and the Human Curve* for how ecologists' ideas hav
 ## Cited by
 
 - [[concepts/major-evolutionary-transitions|Major Evolutionary Transitions]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

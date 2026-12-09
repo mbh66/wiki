@@ -8,13 +8,13 @@ publisher: "Ecology Letters 16(5): 695-706"
 doi: "10.1111/ele.12080"
 url: "https://doi.org/10.1111/ele.12080"
 tags: ["source", "mycelium-and-the-human-curve", "facilitation"]
-subject: ["ecology"]
+subject: ["restoration"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E1"
 finding: "Plant interactions shift towards facilitation as environmental stress increases."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -28,6 +28,7 @@ The wiki uses it for the point that cooperation among plants tracks stress, a di
 
 - [[concepts/cooperation-after-stress|Cooperation After Stress]]
 - [[people/ancestors/sahtouris-elisabet|Elisabet Sahtouris]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

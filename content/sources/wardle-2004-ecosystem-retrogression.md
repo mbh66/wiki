@@ -8,13 +8,13 @@ publisher: "Science 305(5683): 509-513"
 doi: "10.1126/science.1098778"
 url: "https://doi.org/10.1126/science.1098778"
 tags: ["source", "mycelium-and-the-human-curve", "succession"]
-subject: ["ecology"]
+subject: ["restoration"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E2"
 finding: "Long-term succession ends in a decline (retrogressive) phase as phosphorus runs down."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -31,6 +31,7 @@ The wiki uses it for the point that ecosystems do not settle into a stable matur
 - [[concepts/major-evolutionary-transitions|Major Evolutionary Transitions]]
 - [[concepts/sensor-response-money|Sensor-Response Money]]
 - [[glossary/f-l/globalization|Globalization]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

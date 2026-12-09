@@ -8,21 +8,25 @@ publisher: "Journal of Law and Economics 33(1): 1-25"
 doi: "10.1086/467198"
 url: "https://www.journals.uchicago.edu/doi/10.1086/467198"
 tags: ["source", "mycelium-and-the-human-curve", "path-dependence"]
-subject: ["economy", "history"]
+subject: ["economics"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E3"
 finding: "Claims that the Dvorak keyboard is superior trace largely to studies by its inventor; better-controlled tests show little advantage."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
 S. J. Liebowitz, Stephen E. Margolis (1990). *The Fable of the Keys*. Journal of Law and Economics 33(1): 1-25. DOI: [10.1086/467198](https://doi.org/10.1086/467198).
 
-The authors re-examine the best-known case of path dependence, the survival of the QWERTY keyboard. They argue that claims of the Dvorak layout's superiority trace largely to Dvorak's own studies, and that better-controlled tests show little advantage [IC]. The paper answers Paul David's 1985 account of QWERTY as lock-in to an inferior standard.
+The authors re-examine the best-known case of [[glossary/m-s/path-dependence|path dependence]], the survival of the QWERTY keyboard. They argue that claims of the Dvorak layout's superiority trace largely to Dvorak's own studies, and that better-controlled tests show little advantage [IC]. The paper answers Paul David's 1985 account of QWERTY as lock-in to an inferior standard.
 
 The wiki uses it for memory (row F17) in *Mycelium and the Human Curve*.
+
+## Cited by
+
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

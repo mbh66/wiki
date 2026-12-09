@@ -8,13 +8,13 @@ publisher: "Academy of Management Journal 55(3): 541-562"
 doi: "10.5465/amj.2010.0696"
 url: "https://doi.org/10.5465/amj.2010.0696"
 tags: ["source", "mycelium-and-the-human-curve", "psychology"]
-subject: ["economy"]
+subject: ["economics"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E1"
 finding: "Responsibility and nearness to completion predict escalation; the sunk cost effect is not robust once completion is separated out; almost all evidence comes from laboratories."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -27,6 +27,10 @@ The sunk cost effect weakens on closer analysis. In the 28 samples where sunk co
 Almost all the evidence comes from laboratories. For responsibility, four non-laboratory samples gave a lower estimate (.178) than 50 laboratory samples (.277), with overlapping confidence intervals; for sunk costs and completion there were too few non-laboratory studies to test (p. 550) [IC]. The authors report very few longitudinal or field studies [IC].
 
 The wiki uses it for exploration (row F1) in *Mycelium and the Human Curve*. Experiments show people keep funding failing projects when they feel responsible for them and when completion is near. How far this holds for organisations in the field is thinly measured.
+
+## Cited by
+
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

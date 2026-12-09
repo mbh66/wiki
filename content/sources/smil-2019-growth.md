@@ -14,7 +14,7 @@ standing: "Widely reviewed, in the Guardian, New Scientist and Physics World amo
 on_seed_list: "no"
 grade: "[IC]"
 created: 2026-11-20
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 anabranch_group: "12. Growth curves and limits"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -67,18 +67,19 @@ anabranch_t9_basis: "summary"
 
 Vaclav Smil (2019). *Growth: From Microorganisms to Megacities*. The MIT Press, Cambridge, MA. xxv + 634 pages. ISBN: 9780262042833.
 
-Smil, a distinguished professor emeritus at the University of Manitoba, surveys growth in four domains: living matter, energy, human artefacts, and populations, societies and economies [IC]. He finds S-shaped, confined growth common across them [IC]. In chapter 5 he fits a logistic curve to the territory of the Roman republic and empire, using data from Rein Taagepera (Figure 5.11), whose caption shows an implied future trajectory from the fit [TBV until checked against the book], and treats the course of civilisations in a section of its own [TBV]. His publisher's summary says that course encompasses both decline and renewal, and that the trajectory of modern civilisation remains uncertain [IC].
+Smil, a distinguished professor emeritus at the University of Manitoba, surveys growth in four domains: living matter, energy, human artefacts, and populations, societies and economies [IC]. He finds S-shaped, confined growth common across them [IC]. Read in full for the wiki in December 2026.
 
-Reviewers draw out his caution about models. Physics World reports his example of four different growth curves that all fit Mozart's output well, yet project very different totals at age 50 [IC]. A catalogue review notes his argument that growth in a finite universe entails decline [IC].
+In his preface he cautions against any simplistic embrace of even the best statistical fits for long-term forecasting (p. xxiii) [IC]. He shows why with Mozart: a symmetrical logistic, an asymmetrical sigmoid and two polynomial regressions all fit the composer's output with R² of about 0.99, yet project totals ranging from 759 to more than 1,300 works by the age of 50 (pp. 44-46, Figure 1.17) [IC]. In the same passage he records logistic forecasts by Theodore Modis that failed, among them saturation levels for world air traffic and for the global car fleet, which the actual totals later far exceeded [IC].
 
-In his preface Smil warns against any simplistic embrace of even the best statistical fits for long-term forecasting (p. xxiii); with the Mozart example reported independently by Physics World, the caution is [IC]. Michael Haupt's notes on the book (December 2026) also report Smil arguing that, without hindsight, one cannot know which part of a curve one is on while it is still unfolding, but give no page for it [TBV].
+In chapter 5 he fits a logistic curve to the territory of the Roman republic and empire from 509 BCE to Trajan, using data from Rein Taagepera (Figure 5.11). The fit is excellent, and Smil uses it to show how useless such models are as predictive tools: a forecaster in Trajan's time would have expected a comfortable plateau, and the western empire fell within four centuries [IC]. In the section on civilisations he argues that their growth cannot be captured by a small set of variables or by composite indexes, and compares long-term multiples of particular variables (pp. 436-448) [IC]. In the preface he describes the outcomes for societies as ranging from decline and demise to sometimes remarkable renewal, and calls the trajectory of modern civilisation uncertain [IC].
 
-The wiki takes from it a careful user of logistic curves who holds that a good fit describes the record and does not certify a forecast [IC], and who doubts that a fit can show where a system now stands [TBV until the passage is located].
+The wiki takes from it a careful user of logistic curves who holds that a good fit describes the record and does not certify a forecast, and that a fit cannot show where a system now stands [IC]. A sentence attributed to the book in summary notes, that one never knows what sort of ride one is on until it is over, was not found in the text and is not used.
 
 The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it is silent on T1; it is silent on T2; it is silent on T3; it qualifies T4; it is silent on T5; it is silent on T6; it qualifies T7; it qualifies T8; it is silent on T9.
 
 ## Cited by
 
+- [[sources/modis-2002-forecasting-growth-complexity|Forecasting the Growth of Complexity and Change]]
 - [[research/evolution-of-consciousness/anabranch/t1-consciousness-exists-beyond-the-body|T1. Consciousness exists beyond the body]]
 - [[research/evolution-of-consciousness/anabranch/t2-information-arrives|T2. Information arrives that Material Consciousness has not explained]]
 - [[research/evolution-of-consciousness/anabranch/t3-the-brain-filters-consciousness|T3. The brain filters consciousness]]
@@ -88,10 +89,13 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
 - [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 
 Edited 8 December 2026 from Michael Haupt's notes on *Growth*: the preface's caution about statistical fits (p. xxiii) is added and graded [IC] with the Physics World report of the Mozart example; the claim that a system's position cannot be known in real time stays [TBV] until its page is located.
+
+Edited 9 December 2026 after reading the book in full: the Mozart, Rome and civilisations passages are added with their pages; the real-time claim now rests on the Rome example and is graded [IC]; a quotation from the summary notes that is not in the book is dropped.
 
 <script type="application/ld+json">
 {

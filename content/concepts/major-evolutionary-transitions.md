@@ -4,7 +4,7 @@ description: "The BioConomy corpus's developmental sequence for human consciousn
 aliases: ["MET", "evolutionary transitions", "Mimetic to Mycelial", "four transitions"]
 tags: ["concept", "bioconomy", "core-framework", "consciousness"]
 created: 2026-03-14
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 source_documents: ["V2_Mycelial_Thesis.md", "The_Last_Empire_and_the_First_Planetary_Organism.md", "The_Arc_of_Economic_Thought_Research_Brief.md", "01. The Substrate Hypothesis Research Brief.md"]
 epistemic_status: "structural-inference"
@@ -72,7 +72,7 @@ Each framework arrives at the same structural observation from its own evidence 
 
 The network's [[frameworks/s-curve-thesis|S-Curve Thesis]] applies the logistic growth principle at civilisational scale and provides the quantitative frame [MS]. Logistic growth is a model fitted to a system's record: it describes the shape of growth within finite conditions, and it does not predict collapse. The network reads the slowdown in energy returns, demographic transitions and debt ratios as evidence that the 12,000-year growth curve since the Neolithic Revolution has entered its deceleration phase [MS]. [[briggs-roger|Roger P. Briggs]]'s *Emerging World* (2021), read in full for the wiki, draws no growth curve for civilisation; it reads the present as the end of the Material era [TBV]. If that reading holds, the growth assumption embedded in every pension fund, business plan, national budget, and retirement strategy rests on a phase that is ending.
 
-The network places the fourth transition at the turn of its civilisational curve [MS]. No study has located that turn in a running series, and in the agrarian states Turchin and Nefedov studied, a new integrative phase followed a crisis once internal conflict had pruned the elite, under a stronger centre ([[sources/turchin-nefedov-secular-cycles|Turchin and Nefedov 2009]]); the book measures no cooperation directly (see [[concepts/cooperation-after-stress|Cooperation After Stress]]). The network holds that cooperative coordination suits the conditions it expects; that case rests on human evidence, such as [[sources/ostrom-governing-commons|Ostrom's studies of commons]], and on the network's stated values. Sahtouris's account of young and mature ecosystems supplies the image; ecologists dispute whether mature ecosystems are more cooperative ([[sources/fukasawa-2020-inoculum-volume|Fukasawa and others 2020]]; [[sources/wardle-2004-ecosystem-retrogression|Wardle, Walker and Bardgett 2004]]).
+The network places the fourth transition at the turn of its civilisational curve [MS]. No study has located that turn in a running series, and in the agrarian states Turchin and Nefedov studied, a new integrative phase followed a crisis once conflict had thinned the elite and the survivors settled among themselves and with a stronger centre; such settlements tended to fade within a generation or two ([[sources/turchin-nefedov-secular-cycles|Turchin and Nefedov 2009]]; see [[concepts/cooperation-after-stress|Cooperation After Stress]]). The network holds that cooperative coordination suits the conditions it expects; that case rests on human evidence, such as [[sources/ostrom-governing-commons|Ostrom's studies of commons]], and on the network's stated values. Sahtouris's account of young and mature ecosystems supplies the image; ecologists dispute whether mature ecosystems are more cooperative ([[sources/fukasawa-2020-inoculum-volume|Fukasawa and others 2020]]; [[sources/wardle-2004-ecosystem-retrogression|Wardle, Walker and Bardgett 2004]]).
 
 ## Epistemic Status
 
@@ -113,6 +113,8 @@ Edited 7 December 2026: the claims that fungal networks share resources between 
 Edited 8 December 2026 from the third research run behind *Mycelium and the Human Curve*: the placing of the fourth transition at the inflection point is marked as the network's reading, the claim that deceleration requires Mycelial coordination is replaced with the network's stated position and its evidence base, and a note on the social-science critique of Holling's adaptive cycle is added under the convergence table.
 
 Edited 8 December 2026 (second edit): the reference to Turchin and Nefedov now reports a new integrative phase after elite pruning, and no longer calls the post-crisis settlement cooperative, following Michael Haupt's notes on *Secular Cycles* and two reviews of it.
+
+Edited 9 December 2026: the Turchin and Nefedov sentence now follows the book, read in full, in place of summary notes.
 
 <script type="application/ld+json">
 {

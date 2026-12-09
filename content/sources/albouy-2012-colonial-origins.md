@@ -8,13 +8,13 @@ publisher: "American Economic Review 102(6): 3059-3076"
 doi: "10.1257/aer.102.6.3059"
 url: "https://www.aeaweb.org/articles?id=10.1257/aer.102.6.3059"
 tags: ["source", "mycelium-and-the-human-curve", "colonial-institutions"]
-subject: ["economy", "history"]
+subject: ["economics", "civilization"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E2"
 finding: "Many settler-mortality rates were assigned from other countries, and the result loses robustness once data issues are controlled."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -23,6 +23,10 @@ David Y. Albouy (2012). *The Colonial Origins of Comparative Development: An Emp
 Albouy re-examines the settler-mortality data that Acemoglu, Johnson and Robinson (2001) used to link colonial history to later institutions and income. He finds that 36 of the 64 countries in the sample were assigned mortality rates from other countries, and that the relationship loses robustness once data issues are controlled [IC]. The original authors replied in the same issue (pages 3077-3110) that limiting the influence of outliers strengthens their results [IC].
 
 The wiki uses it for parasitism (row F18) in *Mycelium and the Human Curve*.
+
+## Cited by
+
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

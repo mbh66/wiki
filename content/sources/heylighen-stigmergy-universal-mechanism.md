@@ -11,7 +11,7 @@ doi: "10.1016/j.cogsys.2015.12.002"
 tags: ["source", "stigmergy", "coordination", "cybernetics", "self-organization"]
 subject: ["coordination"]
 created: 2026-09-04
-updated: 2026-11-09
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -26,6 +26,7 @@ Heylighen's second paper in the same volume (*Stigmergy as a universal coordinat
 - [[concepts/stigmergy|Stigmergy (glossary)]]
 - [[heylighen-francis|Francis Heylighen]]
 - [[glossary/m-s/mycelial-coordination|Mycelial Coordination (glossary)]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

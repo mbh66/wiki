@@ -8,13 +8,13 @@ publisher: "Technological Forecasting and Social Change 46(2): 153-173"
 doi: "10.1016/0040-1625(94)90023-X"
 url: "https://doi.org/10.1016/0040-1625(94)90023-X"
 tags: ["source", "mycelium-and-the-human-curve", "s-curve"]
-subject: ["growth"]
+subject: ["civilization"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E4"
 finding: "Uncertainty in a fitted S-curve depends on the precision of the data and on how much of the curve has run; early fits are unreliable."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -28,6 +28,7 @@ The wiki uses it for the point that a series still running cannot be placed on i
 
 - [[concepts/cooperation-after-stress|Cooperation After Stress]]
 - [[frameworks/s-curve-thesis|The S-Curve Thesis]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

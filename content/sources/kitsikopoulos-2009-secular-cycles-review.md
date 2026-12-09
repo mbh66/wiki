@@ -3,16 +3,16 @@ title: "Review of Secular Cycles, by Peter Turchin and Sergey Nefedov"
 description: "A medieval economic historian's review of Secular Cycles: favourable to its framework, critical of its data handling and of its silence on contrary evidence."
 author: "Harry Kitsikopoulos"
 year: 2009
-type: "book-review"
+type: "article"
 publisher: "EH.Net Economic History Services, December 2009"
 tags: ["source", "mycelium-and-the-human-curve", "civilizational-cycles"]
-subject: ["history", "economy"]
+subject: ["civilization", "economics"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E4"
 finding: "The model has elite competition rising in stagflation and a new cycle starting once crisis prunes the elite; data handling has errors and contrary evidence is omitted."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -25,6 +25,7 @@ The wiki uses it on [[concepts/cooperation-after-stress|Cooperation After Stress
 ## Cited by
 
 - [[concepts/cooperation-after-stress|Cooperation After Stress]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

@@ -7,13 +7,13 @@ type: "journal-article"
 publisher: "Bank of England Quarterly Bulletin 54(1): 14-27"
 url: "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
 tags: ["source", "mycelium-and-the-human-curve", "money"]
-subject: ["economy"]
+subject: ["money"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E4"
 finding: "Commercial banks create most money, as bank deposits, by making new loans; monetary policy is the main constraint."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -22,6 +22,10 @@ Michael McLeay, Amar Radia, Ryland Thomas (2014). *Money creation in the modern 
 Three Bank of England economists explain how money is created. Most money in the modern economy is bank deposits, and commercial banks create those deposits when they make new loans [IC]. The article names monetary policy as the main limit on that creation [IC].
 
 The wiki uses it for trade and exchange (row F4) in *Mycelium and the Human Curve*: because most money is created by lending, financial claims can grow faster than the goods they refer to.
+
+## Cited by
+
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

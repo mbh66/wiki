@@ -10,7 +10,7 @@ doi: "10.1093/cje/bep028"
 tags: ["source", "economic-history", "technological-revolutions", "financial-crisis"]
 subject: ["economics", "finance"]
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -21,6 +21,7 @@ Written after the 2008 crash, the paper applies Perez's surge model to the infor
 ## Cited by
 
 - [[glossary/a-e/deployment-period|Deployment Period (glossary)]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 <script type="application/ld+json">
 {

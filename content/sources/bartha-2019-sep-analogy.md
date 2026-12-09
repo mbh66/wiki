@@ -3,17 +3,17 @@ title: "Analogy and Analogical Reasoning"
 description: "An encyclopedia entry on analogical reasoning, setting out when an inference from one system to another gives grounds for a conclusion."
 author: "Paul Bartha"
 year: 2019
-type: "book-chapter"
+type: "article"
 publisher: "Stanford Encyclopedia of Philosophy (revised 2019)"
 url: "https://plato.stanford.edu/entries/reasoning-analogy/"
 tags: ["source", "mycelium-and-the-human-curve", "analogy"]
-subject: ["philosophy"]
+subject: ["consciousness"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E4"
 finding: "A good analogical argument needs a clear connection in the source and no critical disanalogy between source and target."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -26,6 +26,7 @@ The wiki uses it in *Mycelium and the Human Curve* as the test for when the myce
 ## Cited by
 
 - [[concepts/cooperation-after-stress|Cooperation After Stress]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

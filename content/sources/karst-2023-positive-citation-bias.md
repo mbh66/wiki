@@ -21,7 +21,7 @@ standing: "Author correction issued 15 March 2023 [IC]"
 on_seed_list: "no"
 grade: "[IC]"
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-12-09
 source_project: "BioConomy"
 grid_group: "9. Critics of the sequence"
 grid_steps: ["C3"]
@@ -99,6 +99,7 @@ The [[research/evolution-of-consciousness/grid|claim grid]] codes its positions 
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
 - [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 <script type="application/ld+json">
 {

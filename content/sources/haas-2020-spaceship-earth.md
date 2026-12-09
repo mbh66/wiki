@@ -8,13 +8,13 @@ publisher: "Resources, Conservation and Recycling 163: 105076"
 doi: "10.1016/j.resconrec.2020.105076"
 url: "https://doi.org/10.1016/j.resconrec.2020.105076"
 tags: ["source", "mycelium-and-the-human-curve", "materials"]
-subject: ["economy", "ecology"]
+subject: ["economics", "restoration"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E2"
 finding: "From 1900 to 2015 input cycling rates fell from 43% to 27% while non-circular inputs rose 16-fold."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -23,6 +23,10 @@ Willi Haas, Fridolin Krausmann, Dominik Wiedenhofer, Christian Lauk, Andreas May
 The authors extend their material flow accounts back to 1900. They report that from 1900 to 2015 the share of the economy's inputs that cycled back, through recycling and through ecological cycles, fell from 43% to 27%, while non-circular inputs grew 16-fold and non-circular outputs 10-fold [IC].
 
 The wiki uses it for decomposition and recycling (row F6) in *Mycelium and the Human Curve*.
+
+## Cited by
+
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

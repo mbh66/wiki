@@ -16,7 +16,7 @@ standing: "Updated by Modis in 2020; Korotayev and others read similar series as
 on_seed_list: "no"
 grade: "[IC]"
 created: 2026-11-20
-updated: 2026-11-26
+updated: 2026-12-09
 source_project: "BioConomy"
 anabranch_group: "12. Growth curves and limits"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -71,7 +71,7 @@ Theodore Modis (2002). "Forecasting the Growth of Complexity and Change". *Techn
 
 Modis, a physicist and founder of the consultancy Growth Dynamics, gathers lists of major milestones from the Big Bang to the present compiled by several authors [IC]. He treats the shrinking intervals between milestones as a measure of rising complexity, and fits a logistic curve to the series [IC]. On that fit, the world stands near the middle of the curve, and the rate of change is about to stop accelerating [IC].
 
-Modis revisited the forecast in 2020, in *The 21st Century Singularity and Global Futures*, and reported that the slowdown he expected had begun [IC]. In the same volume Andrey Korotayev fits hyperbolic equations to similar milestone series and reads them as accelerating toward a singularity in the twenty-first century [IC]. Vaclav Smil (2019) warns against placing a system on its curve from how well past data fit [TBV].
+Modis revisited the forecast in 2020, in *The 21st Century Singularity and Global Futures*, and reported that the slowdown he expected had begun [IC]. In the same volume Andrey Korotayev fits hyperbolic equations to similar milestone series and reads them as accelerating toward a singularity in the twenty-first century [IC]. [[sources/smil-2019-growth|Vaclav Smil (2019)]] warns against relying on even the best statistical fits for long-term forecasting (p. xxiii), and records logistic forecasts by Modis that failed (pp. 44-46) [IC]. In his 1992 book *Predictions*, Modis expected world air traffic to reach 90% of its ceiling by the late 1990s, and passenger numbers more than doubled after 2000; a table of saturation levels he reproduced put the world's car fleet near its limit of about 475 million by 1988, and more than a billion cars were registered by 2017 [IC]. Smil also notes Modis's 2005 calculation that internet users could level off at as little as 14% of the world's population, though he did not rule out a new growth phase [IC]. Those forecasts concern technologies over decades; the 2002 complexity fit is a different series and has not been tested in the same way (inference).
 
 The wiki takes from it the closest published fit of a logistic curve to the long history of complexity, which the paper does not tie to any change in consciousness [IC].
 
@@ -88,6 +88,11 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
 - [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
+
+## Provenance
+
+Edited 9 December 2026: Smil's record of Modis's earlier logistic forecasts is added from a reading of Smil (2019) in full, and the Smil citation gives its pages.
 
 <script type="application/ld+json">
 {

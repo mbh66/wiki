@@ -10,7 +10,7 @@ doi: "10.1017/CBO9780511807763"
 tags: ["source", "commons", "governance", "polycentricity"]
 subject: ["commons", "coordination"]
 created: 2026-08-25
-updated: 2026-11-09
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -32,6 +32,7 @@ Ostrom's empirical demonstration that common-pool resources can be sustainably s
 - [[regenerative-economics|Regenerative Economics (glossary)]]
 - [[polycentricity|Polycentricity (glossary)]]
 - [[research/landscape-restoration-sub-saharan-africa|Community-Led Landscape Restoration in Sub-Saharan Africa]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 <script type="application/ld+json">
 {

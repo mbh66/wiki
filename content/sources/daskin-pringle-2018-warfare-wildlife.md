@@ -8,13 +8,13 @@ publisher: "Nature 553: 328-332"
 doi: "10.1038/nature25194"
 url: "https://www.nature.com/articles/nature25194"
 tags: ["source", "mycelium-and-the-human-curve", "conflict"]
-subject: ["ecology", "politics"]
+subject: ["restoration", "political-ecology"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E2"
 finding: "Conflict frequency was the strongest predictor of large-herbivore decline in African protected areas, 1946 to 2010; populations rarely fell beyond recovery."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -27,6 +27,7 @@ The wiki uses it for defence (row F11) in *Mycelium and the Human Curve*.
 ## Cited by
 
 - [[concepts/cooperation-after-stress|Cooperation After Stress]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

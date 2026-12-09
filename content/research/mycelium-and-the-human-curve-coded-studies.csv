@@ -1,0 +1,68 @@
+study,system,scale,growth_measured,model,phase,phase_method,interaction,direction,driver,time_coding
+Trinci 1969,fungus (Aspergillus nidulans),colony,yes (radius),linear radial extension,plateau (steady radial rate after acceleration),measured,none,not-measured,none-proposed,
+Bebber 2007,fungus (Phanerochaete velutina),colony,yes (network),none,acceleration,not decided,none,not-measured,other (selective reinforcement),
+Boddy 2000,fungus (wood-decay basidiomycetes),community,no,none,unknown,not decided,interference-competition,mixed,abiotic-stress; other (species identity),
+Fukasawa Gilmartin Savoury & Boddy 2020 (Fungal Ecol),fungus (three white-rot and three brown-rot basidiomycetes),community,no,none,unknown,not decided,interference-competition,not-measured,other (territory size; succession order),
+Fukasawa Savoury & Boddy 2020 (ISME J),fungus (Phanerochaete velutina),colony,yes (hyphal coverage),none,unknown,not decided,none,not-measured,other (bait volume),
+Hiscox 2017,fungus (six wood-decay basidiomycetes),community,no,none,unknown,not decided,interference-competition,not-measured,other (third competitor),
+Kiers 2011,mycorrhizal network,colony,no,none,unknown,not decided,reciprocal-exchange,no-change,partner-choice,
+Whiteside 2019,fungus (arbuscular mycorrhizal),colony,no,none,unknown,not decided,reciprocal-exchange,towards-cooperation,resource-scarcity,
+Walder & van der Heijden 2015,mycorrhizal network,community,no,none,unknown,not decided,mutualism,mixed,other (sink strength),
+Booth & Hoeksema 2010,mycorrhizal network (canopy trees and seedlings),community,no,none,unknown,not decided,net-effect,not-measured,other (network access; root competition),
+He 2013,plant community,community,no,none,unknown,not decided,facilitation,towards-cooperation,abiotic-stress,
+Maestre 2005,plant community (arid),community,no,none,unknown,not decided,net-effect,no-change,abiotic-stress,
+Corman 2019,ecosystem,ecosystem,no,none,unknown,not decided,mutualism,mixed,time-or-maturity,
+Perez 2002,human economy,society,yes (diffusion),none fitted,inflection (turning point after crash),interpretation,exploitation-competition then reciprocal-exchange,towards-cooperation,institutions,I M (analyst)
+Turchin & Nefedov 2009,human society (agrarian states),society,yes (population),none fitted (demographic-structural model),release (crisis),interpretation of secular cycles,interference-competition,mixed,resource-scarcity; institutions,T I (analyst)
+Debecker & Modis 1994,simulated series,global,yes,logistic,unknown,simulation,none,not-measured,none-proposed,
+Priestley & Tiropanis 2020,human economy or sector (Web patents),sector,yes (patents),logistic then linear,inflection,fitted curve,none,not-measured,none-proposed,M (analyst)
+Querejeta 2003,mycorrhizal network (Quercus agrifolia with EM and AM fungi),individual,no,none,unknown,not decided,mutualism,not-measured,abiotic-stress (soil drying),
+Egerton-Warburton 2007,mycorrhizal network (Quercus seedlings),community,no,none,unknown,not decided,mutualism,not-measured,abiotic-stress (soil drying),
+Ferguson 2003,fungus (Armillaria ostoyae) on conifers,population,no,none,unknown,not decided,parasitism,not-measured,none-proposed,
+Viccini 2001,fungus (several species in solid-state fermentation),colony,yes (biomass),logistic (linear and exponential compared),decline (after plateau in many profiles),fitted curve,none,not-measured,none-proposed,
+Wardle 2004,ecosystem (six forest chronosequences),ecosystem,yes (basal area by stage),none,decline (retrogression after the biomass peak),chronosequence stage,none,not-measured,other (phosphorus depletion),
+Zemunik 2015,plant community (Jurien Bay dunes),community,no,none,decline (retrogressive stages),chronosequence stage,mutualism,mixed,resource-scarcity (phosphorus),
+Allsopp & Stock 1993,plant community (Cape Floristic Region),community,no,none,unknown,not decided,mutualism,not-measured,none-proposed,
+De Villiers 2001,plant community (Strandveld Succulent Karoo),community,no,none,unknown,not decided,facilitation,mixed,abiotic-stress,
+Jetz & Rubenstein 2011,non-human animal society (birds),global,no,none,unknown,not decided,intraspecific-cooperation,towards-cooperation,abiotic-stress (rainfall variability),
+Datta 2013,fungus (Saccharomyces cerevisiae; no mycelium),population,yes (expansion velocity),none,acceleration (expanding front),experimental design,intraspecific-cooperation,towards-cooperation,other (range expansion),
+Song 2010,mycorrhizal network (tomato and Funneliformis mosseae),individual,no,none,unknown,not decided,mutualism,not-measured,other (pathogen attack),
+Babikova 2013,mycorrhizal network (bean),individual,no,none,unknown,not decided,mutualism,not-measured,other (aphid attack),
+File 2012,mycorrhizal network,community,no,none,unknown,not decided,mutualism,towards-cooperation,kinship-or-identity,
+Montgomery 2007,human economy or sector (agriculture),global,no,none,unknown,not decided,none,not-measured,institutions (tillage practice),M I (analyst)
+Sleesman et al 2012,human organisation,individual,no,none,unknown,not decided,none,not-measured,other (responsibility; nearness to completion),I M (analyst)
+Flyvbjerg 2014,human sector (megaprojects),organisation,no,none,unknown,not decided,none,not-measured,other (forecasting bias),I M (analyst)
+Haas et al 2015,human economy (global materials),global,yes,none,unknown,not decided,none,not-measured,none-proposed,M I (analyst)
+Grill et al 2019,human sector (river infrastructure),global,no,none,unknown,not decided,none,not-measured,other (dam building),I M (analyst)
+Jasechko et al 2024,human sector (groundwater),global,yes,linear,unknown,trend sign by aquifer,none,not-measured,institutions,I M (analyst)
+Borrelli et al 2017,human sector (land use),global,yes,none,unknown,not decided,none,not-measured,other (cropland expansion),M I (analyst)
+Daskin and Pringle 2018,wildlife under human conflict,society,yes,exponential,decline,population trend estimates,net-effect,not-measured,other (armed conflict),T I (analyst)
+Schulz et al 2019,human society,society,no,none,unknown,not decided,intraspecific-cooperation,towards-cooperation,institutions,I T (analyst)
+Brender and Drazen 2008,human society (74 democracies),society,yes,none,unknown,not decided,none,not-measured,institutions,I M (analyst)
+Liebowitz and Margolis 1990,human sector (typewriters),sector,no,none,unknown,not decided,exploitation-competition,no-change,other (standards competition),M (analyst)
+Albouy 2012,human society (former colonies),society,yes,none,unknown,not decided,parasitism (analyst's analogy),not-measured,institutions,I T (analyst)
+BIS 2025 Triennial Survey,human economy (foreign exchange),global,yes (daily turnover),none,unknown,not decided,none,not-measured,other (hedging),M (analyst)
+Krippner 2005,human economy (US finance),sector,yes (financial share of profits),none,unknown,not decided,none,not-measured,institutions,M I (analyst)
+Seddon 2020,human economy (London Metal Exchange),sector,yes (trading volume to production),none,unknown,not decided,exploitation-competition,towards-competition,institutions (exchange membership and governance),M I (analyst)
+Wiedmann et al. 2015,human economy (material use),global,yes (material footprint),linear,unknown,not decided,none,not-measured,other (income growth),M (analyst)
+Schandl et al. 2024,human economy (material use),global,yes (extraction and trade),exponential,unknown,average growth 2.3% a year,none,not-measured,other (built environment demand),M (analyst)
+UNEP IRP 2024,human economy (material use),global,yes (extraction and trade),exponential,unknown,average growth 2.3% a year; projection to 2060,none,not-measured,other (affluence and population),M I (analyst)
+Dittrich and Bringezu 2010,human economy (material trade),global,yes (physical trade volume),none,unknown,nine survey years,none,not-measured,other (resource endowment),M (analyst)
+Dittrich Bringezu Schutz 2012,human economy (material trade),global,yes (indirect flows),none,unknown,nine survey years,none,not-measured,other (resource endowment and population density),M (analyst)
+Ndikumana and Boyce 2025,"human economy (capital flows, 30 African countries)",society,yes (unrecorded outflows),none,unknown,not decided,parasitism (analyst's analogy),not-measured,institutions (resource governance),M I (analyst)
+Smith Zidar Zwick 2023,human society (US households),society,yes (top wealth shares),none,unknown,not decided,none,not-measured,other (returns on capital),M (analyst)
+Saez Zucman 2016,human society (US households),society,yes (top wealth shares),none,unknown,not decided,none,not-measured,institutions,M I (analyst)
+Auten Splinter 2024,"human society (US households, income)",society,yes (top income shares),none,unknown,not decided,none,not-measured,institutions,M I (analyst)
+Halstead 1989,human society (early farming Thessaly),society,no,none,unknown,not decided,reciprocal-exchange,towards-competition,other (convertibility of stores),T I (analyst)
+Clemens 2020,human society (origin countries),society,yes (emigration prevalence),none,unknown,turning point from nonparametric fit,none,not-measured,"other (income, demography, education)",M T (analyst)
+Benček and Schneiderheinze 2024,human society (origin countries),society,yes (emigration flows),linear,unknown,country fixed-effects panel,none,not-measured,other (income),M T (analyst)
+Lanati and Thiele 2024,human society (origin countries),society,yes (emigration flows),linear,unknown,not decided,none,not-measured,other (income),M T (analyst)
+Eurofound 2026 (EWCS 2024),human economy (EU labour),society,yes (night work share),none,plateau,survey waves 2005-2024,none,not-measured,none-proposed,I M (analyst)
+Kyba et al. 2017,human society (lighting),global,yes (lit area and radiance),exponential,acceleration,satellite series 2012-2016,none,not-measured,other (lighting growth),M I (analyst)
+Kyba et al. 2023,human society (lighting),global,yes (sky brightness),exponential,acceleration,annual rate fitted to observations,none,not-measured,other (urbanisation and LEDs),M I (analyst)
+Falchi et al. 2016,human society (lighting),global,no,none,unknown,single snapshot,none,not-measured,none-proposed,M I (analyst)
+Rochet Tirole 2003,human economy (platforms),sector,no,none,unknown,model,exploitation-competition,not-measured,institutions,M (analyst)
+Furman 2019,human economy (digital platforms),sector,no,none,unknown,expert review,exploitation-competition,towards-competition,other (network effects),M I (analyst)
+Dell 2010,human society (Peru districts),society,no,none,unknown,regression discontinuity,parasitism (analyst's analogy),not-measured,institutions (forced labour; land tenure),I T (analyst)
+Nunn 2008,human society (African countries),society,no,none,unknown,instrumental variables,parasitism (analyst's analogy),not-measured,institutions,I T (analyst)
+Henrich et al. 2010,human society (15 populations),society,no,none,unknown,not decided,intraspecific-cooperation,not-measured,institutions (markets; world religion),M I (analyst)

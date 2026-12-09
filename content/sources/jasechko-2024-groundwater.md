@@ -8,13 +8,13 @@ publisher: "Nature 625: 715-721"
 doi: "10.1038/s41586-023-06879-8"
 url: "https://www.nature.com/articles/s41586-023-06879-8"
 tags: ["source", "mycelium-and-the-human-curve", "water"]
-subject: ["geography", "ecology"]
+subject: ["water"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E2"
 finding: "Rapid groundwater declines are widespread, especially in dry cropland; levels rose in 6% of aquifer systems, in some cases after deliberate management."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -23,6 +23,10 @@ Scott Jasechko, Hansjörg Seybold, Debra Perrone, Ying Fan, Mohammad Shamsudduha
 The authors analyse water levels in about 170,000 wells across 1,693 aquifer systems [IC]. Rapid declines, of more than half a metre a year, are widespread, especially in dry regions with extensive cropland, and declines accelerated in 30% of regional aquifers [IC]. Levels rose in 6% of aquifer systems, in some cases after policy changes or managed recharge [IC]. Records are sparse for tropical Africa and Latin America [IC].
 
 The wiki uses it for water movement (row F7) in *Mycelium and the Human Curve*.
+
+## Cited by
+
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

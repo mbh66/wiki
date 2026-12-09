@@ -8,13 +8,13 @@ publisher: "Fungal Ecology 45: 100938"
 doi: "10.1016/j.funeco.2020.100938"
 url: "https://www.sciencedirect.com/science/article/abs/pii/S1754504820300507"
 tags: ["source", "mycelium-and-the-human-curve", "fungi"]
-subject: ["ecology"]
+subject: ["restoration"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E1"
 finding: "Fungi holding more wood won more often; later colonisers were more combative; smaller blocks lost a larger share of weight."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -32,6 +32,7 @@ The wiki uses it for the finding that wood-decay fungi compete throughout commun
 - [[people/ancestors/sahtouris-elisabet|Elisabet Sahtouris]]
 - [[concepts/sensor-response-money|Sensor-Response Money]]
 - [[glossary/f-l/globalization|Globalization]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

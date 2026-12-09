@@ -8,13 +8,13 @@ publisher: "Proceedings of the Royal Society B 274(1623): 2307-2315"
 doi: "10.1098/rspb.2007.0459"
 url: "https://doi.org/10.1098/rspb.2007.0459"
 tags: ["source", "mycelium-and-the-human-curve", "fungi"]
-subject: ["ecology"]
+subject: ["restoration"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E1"
 finding: "Phanerochaete velutina thickens busy routes, lets idle links die back, and keeps network robustness as it grows."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -28,6 +28,7 @@ The wiki uses it on [[concepts/mycelial-coordination|Mycelial Coordination]] and
 
 - [[concepts/mycelial-coordination|Mycelial Coordination]]
 - [[frameworks/mycelial-value-creation|Mycelial Value Creation]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

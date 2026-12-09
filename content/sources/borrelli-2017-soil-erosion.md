@@ -8,13 +8,13 @@ publisher: "Nature Communications 8: 2013"
 doi: "10.1038/s41467-017-02142-7"
 url: "https://www.nature.com/articles/s41467-017-02142-7"
 tags: ["source", "mycelium-and-the-human-curve", "soil"]
-subject: ["ecology", "geography"]
+subject: ["restoration"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E2"
 finding: "Estimated global potential water erosion rose 2.5% between 2001 and 2012, mainly through cropland expansion."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -23,6 +23,10 @@ Pasquale Borrelli and others (2017). *An assessment of the global impact of 21st
 The authors model soil loss by water erosion across the world's land. They estimate potential erosion at about 35 Pg a year in 2001, rising by 2.5% to 35.9 Pg by 2012, mainly through the expansion of cropland [IC]. The figures come from a model, with the uncertainty that carries.
 
 The wiki uses it for soil building (row F8) in *Mycelium and the Human Curve*.
+
+## Cited by
+
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

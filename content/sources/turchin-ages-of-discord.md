@@ -8,7 +8,7 @@ publisher: "Beresta Books"
 tags: ["source", "turchin", "structural-demographic-theory", "us-history"]
 subject: ["civilization"]
 created: 2026-08-25
-updated: 2026-11-09
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -23,9 +23,11 @@ Full-length application of structural-demographic theory to American history. Pr
 
 ## Cited by
 
+- [[frameworks/cycle-of-globalization|Cycle of Globalization]]
 - [[frameworks/three-futures|The Three Futures]]
 - [[turchin-peter|Peter Turchin]]
 - [[research/south-africa-on-the-curve|South Africa on the Curve: A Developmental Arc, 1961 to 2026]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 <script type="application/ld+json">
 {

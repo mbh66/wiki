@@ -3,17 +3,17 @@ title: "Review of Technological Revolutions and Financial Capital, by Carlota Pe
 description: "A favourable review of Perez's model of technological revolutions that notes its qualitative method and its small number of cases."
 author: "Bertrand M. Roehner"
 year: 2003
-type: "book-review"
+type: "article"
 publisher: "EH.Net Economic History Services, January 2003"
 url: "https://eh.net/book_reviews/technological-revolutions-and-financial-capital-the-dynamics-of-bubbles-and-golden-ages/"
 tags: ["source", "mycelium-and-the-human-curve", "technological-revolutions"]
-subject: ["economy", "history"]
+subject: ["economics", "civilization"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E4"
 finding: "Favourable; the account is a mostly qualitative stylised narrative over five revolutions, a small-N base that limits firm conclusions."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -26,6 +26,7 @@ The wiki uses it on [[concepts/cooperation-after-stress|Cooperation After Stress
 ## Cited by
 
 - [[concepts/cooperation-after-stress|Cooperation After Stress]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

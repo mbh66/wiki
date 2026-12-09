@@ -4,7 +4,7 @@ description: "Michael Haupt's seven-phase model of the first globalized civiliza
 aliases: ["Cycle of Globalization", "seven phases of globalization", "7 phases of the global civilization", "globalization cycle"]
 tags: ["framework", "s-curve", "civilizational-cycles", "globalization"]
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-09
 source_project: "BioConomy"
 source_documents: ["Cycle of Globalization (Michael Haupt, working note, bit.ly/7-Phases-Glo)", "Cycle of Empire (Michael Haupt, working note, bit.ly/CycleCiv)", "Fact-check research report on both notes (7 November 2026)"]
 epistemic_status: "working-hypothesis"
@@ -32,7 +32,7 @@ From these it draws one inference. Earlier civilizations ended when a successor 
 
 **Structure shapes the kind of collapse.** Graeme Cumming and Garry Peterson reviewed 17 cases of social-ecological collapse and identified 14 mechanisms in five classes. They argue that collapse can only be identified against a stated system identity and a measurable threshold, and that a system's structure shapes the kind of collapse it can undergo [IC].
 
-**Elite overproduction in the late phases.** Turchin's structural-demographic theory identifies a rising number of aspirants to elite positions, against a fixed number of positions, as a driver of instability in the late phases of a secular cycle [IC]. The wiki tests the mechanism on one country in [[research/elite-overproduction-south-africa|Elite Overproduction in South Africa]].
+**Elite overproduction in the late phases.** Turchin's structural-demographic theory identifies a rising number of aspirants to elite positions, against a fixed number of positions, as a driver of instability in the late phases of a secular cycle [IC]. Scope matters here. [[sources/turchin-nefedov-secular-cycles|*Secular Cycles*]] confines the theory to agrarian societies, where more than half the population works in agriculture (Turchin and Nefedov 2009, p. 6) [IC]. For a modern industrial society the citation is Turchin's [[sources/turchin-ages-of-discord|*Ages of Discord*]] (2016), which applies the theory to the United States [IC]. Applying elite overproduction to a civilisation that covers the planet goes beyond both books and is the wiki's extension (inference). The wiki tests the mechanism on one country in [[research/elite-overproduction-south-africa|Elite Overproduction in South Africa]].
 
 ### What is Michael's synthesis
 
@@ -143,6 +143,7 @@ The model offers a reading of the period a BioHub is founded in. Institutions bu
 - Modelski, G. (1987). *[[sources/modelski-long-cycles|Long Cycles in World Politics]]*
 - Wallerstein, I. (1974 to 2011). *[[sources/wallerstein-modern-world-system|The Modern World-System]]*
 - Dalio, R. (2021). *[[sources/dalio-changing-world-order|Principles for Dealing with the Changing World Order]]*
+- Turchin, P. (2016). *[[sources/turchin-ages-of-discord|Ages of Discord]]*
 - Turchin, P., & Nefedov, S. A. (2009). *[[sources/turchin-nefedov-secular-cycles|Secular Cycles]]*
 - Kemp, L. (2019). [[sources/kemp-civilisation-lifespans-2019|"Are we on the road to civilisation collapse?"]]
 - Arbesman, S. (2011). [[sources/arbesman-life-spans-of-empires|"The Life-Spans of Empires"]]
@@ -169,6 +170,8 @@ Built 7 November 2026 from two of Michael Haupt's working notes, "Cycle of Globa
 - The note's detailed event timeline of British and American history is reduced to anchoring events. Corrected dates follow the research report: the gold standard in law in 1816 with convertibility resumed in 1821; the dollar's ascendancy as gradual.
 - The nesting of hegemonic cycles and the inference section are new on this page, drawn from Michael's framing that the cycle of civilizations applies, this time, to the first globalized civilization. The energy-base claim for each hegemon is tagged [TBV].
 - Page numbers for the Tainter quotations follow the research report and should be checked against the printed book.
+
+Edited 9 December 2026: a scope note is added to the elite-overproduction paragraph. *Secular Cycles* covers agrarian societies (p. 6), *Ages of Discord* is cited for a modern industrial case, and the planetary application is marked as the wiki's extension.
 
 <script type="application/ld+json">
 {

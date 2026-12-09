@@ -8,13 +8,13 @@ publisher: "Science 366(6466): eaau5141"
 doi: "10.1126/science.aau5141"
 url: "https://www.science.org/doi/10.1126/science.aau5141"
 tags: ["source", "mycelium-and-the-human-curve", "cooperation"]
-subject: ["history", "economy"]
+subject: ["coordination", "civilization"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E2"
 finding: "Populations with longer exposure to the medieval Western Church have weaker kin-based institutions and more impersonal prosociality."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -27,6 +27,7 @@ The wiki uses it for self and non-self (row F12) in *Mycelium and the Human Curv
 ## Cited by
 
 - [[concepts/cooperation-after-stress|Cooperation After Stress]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 

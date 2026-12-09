@@ -8,13 +8,13 @@ publisher: "Progress in Human Geography 36(4): 475-489"
 doi: "10.1177/0309132511425708"
 url: "https://doi.org/10.1177/0309132511425708"
 tags: ["source", "mycelium-and-the-human-curve", "resilience"]
-subject: ["geography", "philosophy"]
+subject: ["political-ecology", "coordination"]
 briefs: ["mycelium-and-the-human-curve"]
 design: "E4"
 finding: "Extending resilience to society neglects normative questions and the conflicts that drive social change."
 grade: "[IC]"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 source_project: "BioConomy"
 ---
 
@@ -27,6 +27,7 @@ The wiki uses it in *Mycelium and the Human Curve* for how ecologists' ideas hav
 ## Cited by
 
 - [[concepts/major-evolutionary-transitions|Major Evolutionary Transitions]]
+- [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
 
 ## Provenance
 
