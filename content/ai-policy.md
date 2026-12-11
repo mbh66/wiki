@@ -3,7 +3,7 @@ title: "AI Policy"
 aliases: ["ai disclosure", "generative ai policy", "ai transparency"]
 tags: ["orientation", "policy", "ai"]
 created: 2026-09-10
-updated: 2026-09-10
+updated: 2026-12-11
 source_project: "BioConomy"
 source_documents: []
 epistemic_status: "documented-framework"
@@ -39,9 +39,13 @@ The wiki's source annotations (in [[sources/|Sources]]) state what each cited wo
 
 Where the wiki states a framework or thesis as its own contribution (the [[frameworks/emancipation-architecture|Emancipation Architecture]], the [[concepts/substrate-hypothesis|Substrate Hypothesis]], the [[frameworks/time-framework|TIME Framework]] extensions), the intellectual content is the author's. AI served as a drafting and structuring tool, not as a co-author.
 
+## How AI Answers From This Wiki
+
+The site's map for AI agents, [llms.txt](https://wiki.bioconomy.earth/llms.txt), asks agents to follow a published conversation method, [[tools/ai/reading-with-the-reader|Reading with the Reader]]. The method is written out in full so that any reader can see what an AI is doing when it answers from these pages, and switch it on in their own conversation.
+
 ## Provenance
 
-Written 10 September 2026 as a transparency disclosure for the wiki's use of generative AI in content production.
+Written 10 September 2026 as a transparency disclosure for the wiki's use of generative AI in content production. The section on how AI answers from this wiki was added on 11 December 2026.
 
 <script type="application/ld+json">
 {

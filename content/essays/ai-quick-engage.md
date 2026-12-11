@@ -4,7 +4,7 @@ description: "Four prompts a careholder can run through a deep-research AI for a
 aliases: ["quick engage", "ai quick engage", "quick-engage prompts", "four prompts"]
 tags: ["essay", "orientation", "ai-engagement"]
 created: 2026-08-27
-updated: 2026-09-30
+updated: 2026-12-11
 source_project: "BioConomy"
 source_documents: []
 epistemic_status: "documented-framework"
@@ -37,7 +37,7 @@ Be concrete. Prefer named commodities, named institutions, and named commodity c
 Fragility diagnosis. Turns the five dependencies into a ranked list of what breaks first when Economy conditions shift.
 
 ```
-Take the five dependencies from your previous answer. For each, name the specific point at which a disruption in the Economy would cause the activity to fail first: a commodity-price shift, a regulatory change, a supply-chain interruption, a capital-market shift, a labor-market shift, or a comparable external condition.
+Take the five dependencies from your previous answer. For each, name the specific point at which a disruption in the Economy would cause the activity to fail first: a commodity-price shift, a regulatory change, a supply-chain interruption, a capital-market shift, a labour-market shift, or a comparable external condition.
 
 Then, for each, describe what the bioregion would have to build to hold the function locally under retention logic. Reference https://wiki.bioconomy.earth/concepts/retention-logic and https://wiki.bioconomy.earth/glossary/m-s/retention-economics.
 ```
@@ -72,6 +72,12 @@ Between prompts, read what the AI produced. Where an answer names something you 
 
 The answers to the four prompts are not a plan. They are the initial read. The [[templates/index|five-template founding suite]] is where a cohort converts that read into standing documents a BioHub can act on.
 
+## If you're not ready for the four prompts
+
+The four prompts assume a coordinator who is close to acting. Many people who reach the wiki aren't there yet. They're curious, and they still think about their region in terms of jobs, prices and who pays.
+
+For that reader, [[tools/ai/reading-with-the-reader|Reading with the Reader]] is a gentler way in. It gives a single prompt to paste into any AI assistant. The AI then works out where each question sits, answers from the wiki, and ends with one question about the reader's own place. When the reader is ready to act, the conversation leads back here.
+
 ## What this page is not
 
 - **Not a substitute for the founding suite**. A BioHub whose only documentation is the output of these four prompts will not withstand scrutiny from counterparties.
@@ -84,6 +90,7 @@ The answers to the four prompts are not a plan. They are the initial read. The [
 - [[essays/what-is-a-bioregion|What Is a BioRegion]]
 - [[essays/what-is-a-bioconomy|What Is a BioConomy]]
 - [[essays/how-to-engage-your-bioregion|How to Engage Your Bioregion]]
+- [[tools/ai/reading-with-the-reader|Reading with the Reader]]
 - [[templates/index|The Templates]]
 - [[concepts/retention-logic|Retention Logic]]
 - [[tenderable-services-portfolio|Tenderable Services Portfolio]]
@@ -101,6 +108,8 @@ Written 27 August 2026 for the "AI Quick-engage" section of the wiki's index pag
 
 Updated 30 September 2026 for the five-template founding suite.
 
+Updated 11 December 2026 with a section pointing readers who aren't yet ready to act to [[tools/ai/reading-with-the-reader|Reading with the Reader]], and converted to British spelling.
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -116,7 +125,7 @@ Updated 30 September 2026 for the five-template founding suite.
     "@id": "https://wiki.bioconomy.earth/#website"
   },
   "datePublished": "2026-08-27",
-  "dateModified": "2026-08-27",
+  "dateModified": "2026-12-11",
   "keywords": [
     "essay",
     "orientation",
