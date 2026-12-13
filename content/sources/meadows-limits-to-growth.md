@@ -12,7 +12,7 @@ design: "E3"
 on_seed_list: "no"
 grade: "[TBV]"
 created: 2026-09-09
-updated: 2026-11-27
+updated: 2026-12-13
 source_project: "BioConomy"
 anabranch_group: "12. Growth curves and limits"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -89,6 +89,7 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t7-the-bifurcation|T7. The Bifurcation]]
 - [[research/evolution-of-consciousness/anabranch/t8-the-noosphere|T8. The Noosphere near the top of the curve]]
 - [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
+- [[concepts/tools-of-distance|Tools of Distance]]
 
 <script type="application/ld+json">
 {

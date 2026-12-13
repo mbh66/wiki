@@ -9,7 +9,7 @@ url: "https://michael-hudson.com/2002/04/the-new-economic-archaeology-of-debt/"
 tags: ["source", "debt", "money", "ancient-near-east", "debt-cancellation"]
 subject: ["money"]
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-13
 source_project: "BioConomy"
 ---
 Hudson, M. and Van De Mieroop, M. (eds) (2002). *Debt and Economic Renewal in the Ancient Near East*. Bethesda, MD: CDL Press. ISBN 9781883053710.
@@ -19,6 +19,7 @@ This edited volume gathers the work of Assyriologists and economic historians on
 ## Cited by
 
 - [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
+- [[concepts/tools-of-distance|Tools of Distance]]
 
 ## Provenance
 

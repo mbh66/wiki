@@ -79,15 +79,15 @@ My first question: [YOUR QUESTION]
 
 Any question works. These show the range, from a reader still inside the Economy to one getting ready to act. The words in brackets say where each one starts in the table above.
 
-- If a BioHub doesn't make a profit, who pays the people who work for it? (the Economy as it is)
-- Why does my town's money seem to leave as fast as it arrives? (the Economy as it is)
-- How did land and water come to be things you buy and sell? (remembering)
-- Do we really need everyone to agree before an economy can change? (loosening the form)
-- How would I find out which bioregion I live in? (attunement)
-- Could a dry valley earn an income by keeping more of its rain? (what could exist)
-- What's the difference between a BioHub and a co-operative or an NGO? (what could exist)
-- A few of us want to restore our river. What should we do in the first month? (threshold)
-- Has anyone been paid for looking after a catchment, and did it last? (what has been done)
+- If a BioHub doesn't make a profit, who pays the people who work for it? 
+- Why does my town's money seem to leave as fast as it arrives? 
+- How did land and water come to be things you buy and sell? 
+- Do we really need everyone to agree before an economy can change? 
+- How would I find out which bioregion I live in? 
+- Could a dry valley earn an income by keeping more of its rain? 
+- What's the difference between a BioHub and a co-operative or an NGO? 
+- A few of us want to restore our river. What should we do in the first month? 
+- Has anyone been paid for looking after a catchment, and did it last? 
 
 ## Limitations
 

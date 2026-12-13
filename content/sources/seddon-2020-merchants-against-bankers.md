@@ -14,7 +14,7 @@ design: "E3"
 finding: "LME copper trading rose from about 40 times world refined production in 1982 to near 2,000 times around 2012, physical delivery fell below 1% of contracts, and the change followed a contest between merchants and banks."
 grade: "[IC]"
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-13
 source_project: "BioConomy"
 ---
 
@@ -31,6 +31,7 @@ The wiki uses it for row F3b (electrical signalling) in *Mycelium and the Human 
 ## Cited by
 
 - [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
+- [[concepts/tools-of-distance|Tools of Distance]]
 
 ## Provenance
 

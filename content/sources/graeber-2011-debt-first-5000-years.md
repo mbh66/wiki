@@ -8,7 +8,7 @@ publisher: "Melville House"
 tags: ["source", "money", "debt", "monetary-theory", "mutual-credit"]
 subject: ["money"]
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-13
 source_project: "BioConomy"
 ---
 
@@ -24,6 +24,7 @@ David Graeber, an anthropologist, argues that credit and debt came before coinag
 - [[research/retention-logic-market|How the Market Form's Retention Logic Suppresses Emergent Coordination]]
 - [[concepts/the-coercion-continuum|The Coercion Continuum]]
 - [[glossary/a-e/coercion-continuum|The Coercion Continuum (glossary)]]
+- [[concepts/tools-of-distance|Tools of Distance]]
 
 <script type="application/ld+json">
 {

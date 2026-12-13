@@ -235,9 +235,10 @@ plugins:
     options:
       copyrightHolder: "Michael Haupt & Associates"
       links:
+        AI Policy: /ai-policy
+        LLMs: /llms.txt
         GitHub: https://github.com/mbh66/wiki
         Community: https://github.com/mbh66/wiki/discussions
-        AI Policy: /ai-policy
     layout:
       position: footer
       priority: 50

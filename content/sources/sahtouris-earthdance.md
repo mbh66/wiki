@@ -1,6 +1,6 @@
 ---
 title: "EarthDance: Living Systems in Evolution"
-description: "Biologist and evolution theorist argues that the trajectory of biological evolution moves from hostile competition (young ecosystems) to cooperative negotiation (mature ecosystems)."
+description: "Sahtouris's account of evolution moving from competitive young ecosystems to cooperative mature ones, applied to human society. The wiki keeps it as a named image; ecological tests do not support it as stated."
 author: Elisabet Sahtouris
 year: 2000
 type: "book"
@@ -11,11 +11,11 @@ subject: ["consciousness"]
 briefs: ["anabranch"]
 design: "E4"
 finding: "Argues that living systems mature from hostile competition to cooperation, and that humanity can mature in the same way."
-standing: "Read widely in systems and sustainability circles; no academic reviews were checked [TBV]"
+standing: "Read widely in systems and sustainability circles; no academic review was found [IC for the absence]"
 on_seed_list: "yes"
 grade: "[TBV]"
 created: 2026-11-19
-updated: 2026-12-09
+updated: 2026-12-13
 source_project: "BioConomy"
 anabranch_group: "5. Complexity and cosmic evolution"
 anabranch_steps: ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"]
@@ -69,11 +69,15 @@ anabranch_t9_basis: "text"
 Sahtouris, E. (2000). *EarthDance: Living Systems in Evolution.* iUniverse. ISBN: 978-0-595-13067-2.
 - https://www.amazon.com/dp/0595130674
 
-Biologist and evolution theorist argues that the trajectory of biological evolution moves from hostile competition (young ecosystems) to cooperative negotiation (mature ecosystems), not because cooperation is morally superior but because it is structurally more capable in complex environments. Sahtouris identifies three evolutionary thresholds and distinguishes Type I (competitive), Type II (transitional), and Type III (cooperative) ecosystems.
+Sahtouris, a biologist who extended [[margulis-lynn|Lynn Margulis]]'s work on endosymbiosis, tells evolution as a movement from hostile competition in young ecosystems to cooperative negotiation in mature ones. She names three kinds: Type I (competitive), Type II (transitional) and Type III (cooperative). She holds that cooperation wins in complex, crowded ecosystems because it achieves more there than competition can, and she applies the contrast to economies and to humanity as a whole [MS].
 
-In the BioConomy corpus, Sahtouris provides the biological grounding for the civilizational maturation thesis. If human civilization follows the biological pattern (and the S-curve evidence suggests it must), then the transition from [[material-consciousness|Material]] to [[glossary/m-s/mycelial-consciousness|Mycelial Consciousness]] is the civilizational expression of ecological maturation: the same pattern that drives endosymbiosis, mycorrhizal network formation, and the evolution from competitive to cooperative ecosystem dynamics.
+The book argues from endosymbiosis and from the course of evolution as she reads it. It cites no succession study for the young-to-mature pattern, and Sahtouris told David Korten that her species-level claim "should really be researched" [MS]. Her contrast matches Eugene Odum's account of ecosystem development, which lists internal symbiosis as a mark of mature ecosystems ([[sources/odum-1969-ecosystem-development|Odum 1969]]) [IC], and it belongs to the line that runs back to Kropotkin's *Mutual Aid* (1902) [TBV for the text].
 
-Sahtouris's framework converges with M.G. Taylor's systems architecture on the [[concepts/consciousness-and-value-creation|Substrate Hypothesis]]: coordination is a property of the substrate that holds the participants, not a property of the participants themselves.
+The research behind [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]] tested the pattern and does not support it as stated. Odum's maturity model has inconsistent support in the studies that tested it ([[sources/corman-2019-odum-legacy|Corman and others 2019]]) [IC]. Over long timescales ecosystems pass their peak and decline as soil phosphorus runs down ([[sources/wardle-2004-ecosystem-retrogression|Wardle, Walker and Bardgett 2004]]), and on the oldest Jurien Bay dunes plants with fungal partners lost share of cover to plants without them ([[sources/zemunik-2015-nutrient-acquisition-strategies|Zemunik and others 2015]]) [IC]. Wood-decay fungi keep competing as their communities develop ([[sources/fukasawa-2020-inoculum-volume|Fukasawa and others 2020]]) [IC]. The finding closest to her point concerns crowding and hardship: plant neighbours help each other more as conditions grow harsher, up to a limit ([[sources/he-2013-positive-interactions-stress|He, Bertness and Altieri 2013]]) [IC]. In evolutionary theory, cooperation spreads where its benefits return to cooperators, through kinship, repeated dealings, reputation or network structure, and these work at any stage; elapsed time is no mechanism [TBV for the theory texts].
+
+The network keeps her young-to-mature contrast as a named image, attributed to her, for the turn it hopes civilisation will make from [[material-consciousness|Material]] to [[glossary/m-s/mycelial-consciousness|Mycelial Consciousness]] [MS]. The image carries no evidential weight. The case for that turn rests on human evidence, where cooperation after crisis has lasted when institutions held it in place ([[concepts/cooperation-after-stress|Cooperation After Stress]]) [MS].
+
+The network also reads her framework beside M. G. Taylor's systems architecture in support of the [[concepts/consciousness-and-value-creation|Substrate Hypothesis]], which places coordination in the substrate that holds the participants [MS].
 
 The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] codes its positions: it affirms T1; it is silent on T2; it qualifies T3; it affirms T4; it qualifies T5; it affirms T6; it qualifies T7; it qualifies T8; it affirms T9.
 
@@ -95,6 +99,10 @@ The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] cod
 - [[research/evolution-of-consciousness/anabranch/t9-the-confluence|T9. The Confluence]]
 - [[research/evolution-of-consciousness/anabranch/t2-information-arrives|T2. Information arrives that Material Consciousness has not explained]]
 - [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
+
+## Provenance
+
+Edited 13 December 2026 from the research behind *Mycelium and the Human Curve*: the summary now states what the book bases its young-to-mature pattern on, records that the ecological studies tested do not support it as stated, and marks the network's use of it as an image. The earlier claims that her work gives the biological grounding for civilisational maturation, and that the S-curve evidence suggests civilisation must follow the pattern, are withdrawn; the brief found no study placing a turn to cooperation on a growth curve. The standing line now records that no academic review was found.
 
 <script type="application/ld+json">
 {

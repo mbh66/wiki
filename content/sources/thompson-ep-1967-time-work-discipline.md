@@ -12,7 +12,7 @@ design: "E3"
 finding: "Task-orientated time gave way to clock time through factory discipline, fines, schooling and preaching; irregular rhythms persisted."
 grade: "[IC]"
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-13
 source_project: "BioConomy"
 ---
 
@@ -25,6 +25,7 @@ The wiki uses it in [[research/mycelium-and-the-human-curve|Mycelium and the Hum
 ## Cited by
 
 - [[research/mycelium-and-the-human-curve|Mycelium and the Human Curve]]
+- [[concepts/tools-of-distance|Tools of Distance]]
 
 ## Provenance
 

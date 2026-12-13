@@ -64,7 +64,7 @@ Reading path, by where the reader stands:
 - [AI Quick-Engage](https://wiki.bioconomy.earth/essays/ai-quick-engage): Four prompts to copy into any deep-research AI platform alongside your own project documents
 - [PROUT and the BioConomy](https://wiki.bioconomy.earth/essays/prout-and-the-bioconomy): The relationship between Sarkar's Progressive Utilization Theory and the BioConomy framework
 
-## Concepts (52 entries)
+## Concepts (53 entries)
 
 Core coordination and economic concepts. Key entries:
 
@@ -84,6 +84,7 @@ Core coordination and economic concepts. Key entries:
 - [Surveillance Capitalism](https://wiki.bioconomy.earth/concepts/surveillance-capitalism): Digital enclosure as the third future scenario
 - [Consensus Is Not the Bottleneck](https://wiki.bioconomy.earth/concepts/consensus-is-not-the-bottleneck): Why paradigm transitions do not require majority agreement
 - [Cooperation After Stress](https://wiki.bioconomy.earth/concepts/cooperation-after-stress): Working hypothesis that cooperation rises under stress and lasts where institutions reward it, tested against fungal, plant and human evidence
+- [Tools of Distance](https://wiki.bioconomy.earth/concepts/tools-of-distance): The technologies from the first granaries to the shipping container that let people act on goods and debts at a distance, read against the Anabranch thesis
 - [Stigmergy](https://wiki.bioconomy.earth/concepts/stigmergy): Indirect coordination through environmental traces
 - [The BioPlace Layer](https://wiki.bioconomy.earth/concepts/the-bioplace-layer): The human-land coordination interface
 - [Bioregional Addressing](https://wiki.bioconomy.earth/concepts/bioregional-addressing): Addressing systems rooted in ecological rather than political boundaries
@@ -190,7 +191,7 @@ Full concepts index: https://wiki.bioconomy.earth/concepts/
 
 ## Sources
 
-- [Sources index](https://wiki.bioconomy.earth/sources/): 845 annotated bibliography entries, each stating what the work argues and why it matters here
+- [Sources index](https://wiki.bioconomy.earth/sources/): 862 annotated bibliography entries, each stating what the work argues and why it matters here
 
 ## Resources
 

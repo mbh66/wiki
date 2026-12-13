@@ -9,7 +9,7 @@ url: "http://www.beacon.org/The-Great-Transformation-P72.aspx"
 tags: ["source", "political-economy", "double-movement", "fictitious-commodities"]
 subject: ["economics", "coordination"]
 created: 2026-08-25
-updated: 2026-11-09
+updated: 2026-12-13
 source_project: "BioConomy"
 ---
 
@@ -32,6 +32,7 @@ Polanyi's account of the rise and self-destruction of nineteenth-century market 
 - [[concepts/participation-and-conformity|Participation and Conformity]]
 - [[concepts/globalization|Globalization]]
 - [[research/glocalization-and-the-evolution-of-production|Glocalization and the Evolution of Production]]
+- [[concepts/tools-of-distance|Tools of Distance]]
 
 <script type="application/ld+json">
 {
