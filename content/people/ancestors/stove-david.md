@@ -24,7 +24,7 @@ Reviewers split. Several disliked the polemic and still conceded that Stove had 
 
 His positive case is in *The Rationality of Induction* (1986). It argues, with the tools of probability theory, that some inductive arguments do raise the probability of their conclusions, so Hume's scepticism is false `[TBV]`.
 
-The 1982 book has been reissued twice. Macleay Press published it in 1998 as *Anything Goes: Origins of the Cult of Scientific Irrationalism*. In 2024 it appeared again as *Scientific Irrationalism: Origins of a Postmodern Cult*, with an afterword by James Franklin on how the book was received `[IC]`. Emily Kaplan announced a redesigned Stove book from Broken Science for October `[MS]`.
+The 1982 book has been reissued twice. Macleay Press published it in 1998 as *Anything Goes: Origins of the Cult of Scientific Irrationalism*. In 2024 it appeared again as *Scientific Irrationalism: Origins of a Postmodern Cult*, with an afterword by James Franklin on how the book was received `[IC]`. In a talk from about 2024, [[people/theorists/kaplan-emily|Emily Kaplan]] announced a redesigned Stove book from the [[wiki-related/broken-science-initiative|Broken Science Initiative]] for October `[MS]`, most likely this edition `[TBV]`.
 
 Stove also wrote polemics on other subjects. One argued that women are intellectually inferior to men, and it drew strong condemnation `[TBV]`. This wiki draws only on his work on induction and probability.
 

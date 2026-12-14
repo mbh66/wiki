@@ -16,7 +16,7 @@ Philosophy of science asks how a claim about the world earns belief, and how far
 
 Every page on this wiki makes claims and tags them `[IC]`, `[MS]` or `[TBV]`. The [[research/evolution-of-consciousness/anabranch/index|Anabranch thesis]] goes further. It sets nine claims against a library of sources, for and against. Both habits rest on a view of how evidence works.
 
-Its inputs are three talks and one website, all from December 2026. Greg Glassman, founder of CrossFit and of the Broken Science Initiative, traces the trouble to a quarrel about probability that began around 1900. Emily Kaplan, his colleague at Broken Science, documents fraud and failed replication in medical research. David Siegel describes Nullius, a market where people stake tokens on whether a scientific claim holds up. The Nullius site, [nullius.net](https://nullius.net), opens with a carousel of thirteen statements by journal editors and public officials about the state of published research. Those thirteen voices are listed below.
+Its inputs are two talks, two short videos and one website. [[people/theorists/glassman-greg|Greg Glassman]], founder of CrossFit and co-founder of the [[wiki-related/broken-science-initiative|Broken Science Initiative]], traces the trouble to a quarrel about probability that began around 1900; he gave his talk in 2026 `[TBV]`, the year he stepped back from Broken Science. [[people/theorists/kaplan-emily|Emily Kaplan]], the initiative's co-founder and chief executive, documents fraud and failed replication in medical research, in a talk that dates from about 2024 `[TBV]`. [[people/theorists/siegel-david|David Siegel]] describes [[wiki-related/nullius|Nullius]], a market where people stake tokens on whether a scientific claim holds up. The website and Siegel's videos were read in December 2026. The Nullius site, [nullius.net](https://nullius.net), opens with a carousel of thirteen statements by journal editors and public officials about the state of published research. Those thirteen voices are listed below.
 
 The speakers agree that much published research can't be trusted. They don't agree on why, or on what would fix it.
 
@@ -173,6 +173,7 @@ The [[glossary/a-e/anabranch|Anabranch]] reads the last 12,000 years as two chan
 - [[concepts/consensus-is-not-the-bottleneck|Consensus Is Not the Bottleneck]]
 - [[concepts/structures-of-consciousness|Structures of Consciousness]]
 - [[glossary/m-s/mycelial-consciousness|Mycelial Consciousness]]
+- Speakers and projects: [[people/theorists/glassman-greg|Greg Glassman]], [[people/theorists/kaplan-emily|Emily Kaplan]], [[people/theorists/siegel-david|David Siegel]], [[wiki-related/broken-science-initiative|Broken Science Initiative]], [[wiki-related/nullius|Nullius]]
 - People: [[people/ancestors/bacon-francis|Francis Bacon]], [[people/ancestors/hume-david|David Hume]], [[people/ancestors/bayes-thomas|Thomas Bayes]], [[people/ancestors/laplace-pierre-simon|Pierre-Simon Laplace]], [[people/ancestors/jeffreys-harold|Harold Jeffreys]], [[people/ancestors/fisher-ronald|Ronald Fisher]], [[people/ancestors/venn-john|John Venn]], [[people/ancestors/neyman-jerzy|Jerzy Neyman]], [[people/ancestors/pearson-egon|Egon Pearson]], [[people/ancestors/popper-karl|Karl Popper]], [[people/ancestors/jaynes-e-t|E. T. Jaynes]], [[people/ancestors/polya-george|George Pólya]], [[people/ancestors/cox-richard-t|Richard T. Cox]], [[people/ancestors/stove-david|David Stove]], [[people/theorists/gigerenzer-gerd|Gerd Gigerenzer]], [[people/theorists/ioannidis-john|John Ioannidis]]
 - [[sources/kuhn-t-1962-structure-of-scientific-revolutions|The Structure of Scientific Revolutions]]
 - [[sources/popper-poverty-of-historicism|The Poverty of Historicism]]
@@ -182,8 +183,8 @@ The [[glossary/a-e/anabranch|Anabranch]] reads the last 12,000 years as two chan
 
 ### Talks and websites
 
-- Glassman, G. *The Origins of the Mess*. Talk, Broken Science Initiative event, 2026. [Video](https://www.youtube.com/watch?v=JqNtLXapd5w)
-- Kaplan, E. *An Introduction to the Disease Economy*. Talk, Broken Science Initiative event, 2026. [Video](https://www.youtube.com/watch?v=9kOgtf32x64)
+- Glassman, G. *The Origins of the Mess*. Talk, Broken Science Initiative event, 2026 `[TBV]`. [Video](https://www.youtube.com/watch?v=JqNtLXapd5w)
+- Kaplan, E. *An Introduction to the Disease Economy*. Talk, Broken Science Initiative event, about 2024 `[TBV]`. [Video](https://www.youtube.com/watch?v=9kOgtf32x64)
 - Siegel, D. *Nullius system for science validation summary*. Video, 2026. [Video](https://www.youtube.com/watch?v=gDz5xGtsqCs)
 - Siegel, D. *Nullius*. Website, read 14 December 2026. [nullius.net](https://nullius.net)
 - Broken Science Initiative. [brokenscience.org](https://brokenscience.org)
