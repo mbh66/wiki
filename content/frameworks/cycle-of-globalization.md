@@ -47,7 +47,7 @@ The seven phases and their labels, the choice of 1648 as the start, every phase 
 | 3. Expansion | 1815 to 1914 | Expansion | Pax Britannica; gold standard in law (1816) with convertibility resumed (1821); repeal of the Corn Laws (1846); world commodity markets converging from the 1820s; sterling as reserve currency (1870 to 1914) | Britain |
 | 4. Conflict and warnings of overshoot | 1914 to 1971 | Age of conflict | Two world wars and the Depression; Bretton Woods (1944); the dollar overtaking sterling gradually from the 1920s to the 1950s; decolonization | Britain to the United States |
 | 5. Universal empire and hubris | 1971 to 2008 | Universal empire | End of dollar convertibility to gold (1971); *The Limits to Growth* (1972); oil shock (1973); capital liberalization; WTO (1995); the US-led unipolar period after 1991 | United States |
-| 6. Decay and crisis | 2008 onward | Decay | Global financial crisis (2008 to 2009); the plateau in trade integration; the [[concepts/deceleration-indicators|deceleration indicators]]; the closure of the Strait of Hormuz (2026) | United States, contested |
+| 6. Decay and crisis | 2008 onward | Decay | Global financial crisis (2008 to 2009); the plateau in trade integration; the [[concepts/deceleration-indicators\|deceleration indicators]]; the closure of the Strait of Hormuz (2026) | United States, contested |
 | 7/0. Transition | 2020s onward, overlapping Phase 6 | Invasion | Projection (see below) | None settled |
 
 The event dates are matters of record [IC]. Their grouping into phases is the model's [MS].

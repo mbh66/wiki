@@ -45,19 +45,19 @@ A second group answered the first. Glassman names both rosters, and invites list
 
 | Lineage | Figure | Key work | What they contributed |
 |---|---|---|---|
-| Inductive and probabilist | [[people/ancestors/bacon-francis|Francis Bacon]] | *Novum Organum*, 1620 | Experiment and induction as the method of science |
-| | [[people/ancestors/bayes-thomas|Thomas Bayes]] | "An Essay towards solving a Problem in the Doctrine of Chances", 1763 | Updating belief on evidence |
-| | [[people/ancestors/laplace-pierre-simon|Pierre-Simon Laplace]] | *Théorie analytique des probabilités*, 1812 | Probability as reasoning under incomplete knowledge |
-| | [[people/ancestors/jeffreys-harold|Harold Jeffreys]] | *Theory of Probability*, 1939 | Bayesian inference applied to physical science |
-| | [[people/ancestors/polya-george|George Pólya]] | *Mathematics and Plausible Reasoning*, 1954 | Analogy and induction as the means of mathematical discovery |
-| | [[people/ancestors/cox-richard-t|Richard T. Cox]] | "Probability, frequency and reasonable expectation", 1946 | A proof that consistent reasoning about plausibility must obey the rules of probability |
-| | [[people/ancestors/jaynes-e-t|E. T. Jaynes]] | *Probability Theory: The Logic of Science*, 2003 | Probability as the logic of science, built on Cox |
-| | [[people/ancestors/stove-david|David Stove]] | *Popper and After: Four Modern Irrationalists*, 1982 | A philosopher's case that induction is rational and its critics are not |
-| Deductive and frequentist | [[people/ancestors/hume-david|David Hume]] | *Enquiry Concerning Human Understanding*, 1748 | The problem of induction, read here as the starting point |
-| | [[people/ancestors/venn-john|John Venn]] | *The Logic of Chance*, 1866 | Probability as long-run frequency |
-| | [[people/ancestors/fisher-ronald|Ronald Fisher]] | *Statistical Methods for Research Workers*, 1925 | Significance tests and the p-value |
-| | [[people/ancestors/neyman-jerzy|Jerzy Neyman]] and [[people/ancestors/pearson-egon|Egon Pearson]] | Papers on hypothesis testing, 1933 | Decision rules with set error rates |
-| | [[people/ancestors/popper-karl|Karl Popper]] | *Logik der Forschung*, 1934 | Falsifiability as the mark of science |
+| Inductive and probabilist | [[people/ancestors/bacon-francis\|Francis Bacon]] | *Novum Organum*, 1620 | Experiment and induction as the method of science |
+| | [[people/ancestors/bayes-thomas\|Thomas Bayes]] | "An Essay towards solving a Problem in the Doctrine of Chances", 1763 | Updating belief on evidence |
+| | [[people/ancestors/laplace-pierre-simon\|Pierre-Simon Laplace]] | *Théorie analytique des probabilités*, 1812 | Probability as reasoning under incomplete knowledge |
+| | [[people/ancestors/jeffreys-harold\|Harold Jeffreys]] | *Theory of Probability*, 1939 | Bayesian inference applied to physical science |
+| | [[people/ancestors/polya-george\|George Pólya]] | *Mathematics and Plausible Reasoning*, 1954 | Analogy and induction as the means of mathematical discovery |
+| | [[people/ancestors/cox-richard-t\|Richard T. Cox]] | "Probability, frequency and reasonable expectation", 1946 | A proof that consistent reasoning about plausibility must obey the rules of probability |
+| | [[people/ancestors/jaynes-e-t\|E. T. Jaynes]] | *Probability Theory: The Logic of Science*, 2003 | Probability as the logic of science, built on Cox |
+| | [[people/ancestors/stove-david\|David Stove]] | *Popper and After: Four Modern Irrationalists*, 1982 | A philosopher's case that induction is rational and its critics are not |
+| Deductive and frequentist | [[people/ancestors/hume-david\|David Hume]] | *Enquiry Concerning Human Understanding*, 1748 | The problem of induction, read here as the starting point |
+| | [[people/ancestors/venn-john\|John Venn]] | *The Logic of Chance*, 1866 | Probability as long-run frequency |
+| | [[people/ancestors/fisher-ronald\|Ronald Fisher]] | *Statistical Methods for Research Workers*, 1925 | Significance tests and the p-value |
+| | [[people/ancestors/neyman-jerzy\|Jerzy Neyman]] and [[people/ancestors/pearson-egon\|Egon Pearson]] | Papers on hypothesis testing, 1933 | Decision rules with set error rates |
+| | [[people/ancestors/popper-karl\|Karl Popper]] | *Logik der Forschung*, 1934 | Falsifiability as the mark of science |
 
 Glassman draws on Pólya for one point in particular. Every great theorem was known to be true before anyone proved it, and that confidence is what kept mathematicians at the proof. Pólya named two routes to that confidence, analogy and induction. Goldbach's conjecture, that every even number above two is the sum of two primes, has never been proved. It has been checked by computer to 4 × 10¹⁸ `[TBV]`, and nobody expects it to fail at the next number. Glassman puts the checked range at "a one followed by 180 million zeros" `[MS]`; the published check is far smaller. Richard Cox then showed, Glassman says, that the link between plausible and demonstrative reasoning is itself deductive, which gives probability a logical proof `[MS]`.
 
@@ -100,7 +100,7 @@ Kaplan and Siegel make their case with examples. Several check out against the r
 
 | Case | As the speaker gives it | What the record shows |
 |---|---|---|
-| [[people/theorists/ioannidis-john|Ioannidis]], "Why most published research findings are false" | Most published findings are false; the hotter the field, the worse (Siegel) | Published in *PLoS Medicine*, 2005, and among the most cited papers in medicine `[IC]` |
+| [[people/theorists/ioannidis-john\|Ioannidis]], "Why most published research findings are false" | Most published findings are false; the hotter the field, the worse (Siegel) | Published in *PLoS Medicine*, 2005, and among the most cited papers in medicine `[IC]` |
 | Amgen replication | 11 of 53 landmark cancer studies replicated (Kaplan) | Begley and Ellis (2012) confirmed 6 of 53, or 11 per cent `[IC]`. The speaker's figure is the percentage read as a count |
 | Dana-Farber Cancer Institute | Sholto David flagged 58 papers; leaders named on many; the research integrity officer an author of three (Kaplan) | David's January 2024 blog post covered more than 30 papers by four senior scientists `[IC]`. The institute asked for 6 retractions and 31 corrections, found 3 needed no action, and said the officer had recused himself from the three he co-wrote `[IC]`. Seven retractions by April 2024 `[IC]` |
 | Amyloid-beta, Alzheimer's research | Images manipulated in a 2006 foundational paper; retracted years late (Kaplan) | Lesné and colleagues, *Nature* 2006, retracted in 2024. All authors except Lesné agreed `[IC]`. The senior author holds that the retraction doesn't put the amyloid hypothesis in question `[IC]` |

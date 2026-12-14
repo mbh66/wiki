@@ -47,9 +47,9 @@ Both forces are present, and policy explains most of the measured shift since 20
 
 | Move | What happens | Who governs afterward | Matches the wiki's glocalization? |
 |---|---|---|---|
-| [[glossary/m-s/reshoring|Reshoring]] | Production returns to the firm's home country | The same firm | No |
-| [[glossary/m-s/nearshoring|Nearshoring]] | Production moves to a neighboring country | The same firm or its suppliers | No |
-| [[glossary/f-l/friendshoring|Friendshoring]] | Production moves to a politically aligned country | The same firm or its suppliers | No |
+| [[glossary/m-s/reshoring\|Reshoring]] | Production returns to the firm's home country | The same firm | No |
+| [[glossary/m-s/nearshoring\|Nearshoring]] | Production moves to a neighboring country | The same firm or its suppliers | No |
+| [[glossary/f-l/friendshoring\|Friendshoring]] | Production moves to a politically aligned country | The same firm or its suppliers | No |
 | Regionalization | Trade concentrates within a world region or bloc | Mixed, mostly existing owners | No |
 | Relocalization | Production returns to the place of consumption | Varies; matches only when governed in place | Only under place-based governance |
 

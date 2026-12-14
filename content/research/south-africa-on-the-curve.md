@@ -114,7 +114,7 @@ The corpus lists the indicators of a decelerating curve in [[concepts/decelerati
 | Debt service | 5.4% of GDP and 21.3% of revenue in 2025/26 | [IC] |
 | Investment | 29.2% of GDP (1976), 21.6% (2008), 13.9% (2025) | [IC] |
 | Fertility | 6.1 births per woman (1961), 2.2 (2024) | [IC] |
-| Diminishing returns to complexity | IMF staff link the fall in total factor productivity after 2008 to "high levels of bureaucracy, red tape, governance deficiencies and corruption during the 'state capture' era (2009-2018), and inefficient state-owned enterprises" | [IC] for the finding; reading it as [[sources/tainter-collapse-complex-societies|Tainter's]] mechanism is a structural inference |
+| Diminishing returns to complexity | IMF staff link the fall in total factor productivity after 2008 to "high levels of bureaucracy, red tape, governance deficiencies and corruption during the 'state capture' era (2009-2018), and inefficient state-owned enterprises" | [IC] for the finding; reading it as [[sources/tainter-collapse-complex-societies\|Tainter's]] mechanism is a structural inference |
 | Wage-productivity gap, household debt, water stress | Not compiled for this brief | [TBV] |
 
 One reading departs from the corpus. The S-curve brief describes deceleration as a late phase of mature economies. South Africa's income per person stalled at about US\$6,000 in constant 2015 dollars, a level the mature economies passed generations earlier [IC]. If South Africa is decelerating, it is decelerating at middle income [structural inference, flagged].
